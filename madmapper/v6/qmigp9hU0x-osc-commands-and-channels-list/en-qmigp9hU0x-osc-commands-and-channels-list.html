@@ -1,27 +1,50 @@
-<h1 data-path-to-node="0">OSC Commands</h1>
-<p data-path-to-node="1">MadMapper allows you to map any OSC address to any parameter using the Controls dialog found under the Edit menu. However, all parameters also have predefined addresses, allowing you to directly send OSC messages to those addresses to change parameters. Using predefined addresses means you bypass any input range, output range, or filtering settings within MadMapper.</p>
-<p data-path-to-node="2">You can find predefined OSC addresses using the following methods:</p>
-<ul data-path-to-node="3">
+<h1>OSC Commands</h1>
+<p>MadMapper allows you to map any OSC address to any parameter using the Controls dialog found under the Edit menu. However, all parameters also have predefined addresses, allowing you to directly send OSC messages to those addresses to change parameters. Using predefined addresses means you bypass any input range, output range, or filtering settings within MadMapper.</p>
+<p>You can find predefined OSC addresses using the following methods:</p>
+<ul>
 <li>
-<p data-path-to-node="3,0,0">Right-clicking a widget and choosing "Copy OSC address".</p>
+<p>Right-clicking a widget and choosing "Copy OSC Address".</p>
 </li>
 <li>
-<p data-path-to-node="3,1,0">Pressing the "+" button in the Controls Dialog to view the address hierarchy.</p>
+<p>Pressing the "+" button in the Controls Dialog to view the address hierarchy.</p>
 </li>
 <li>
-<p data-path-to-node="3,2,0">Selecting a control from the list on the left and using the Edit/Copy command.</p>
+<p>Selecting a control from the list on the left and using the Edit/Copy command.</p>
 </li>
 <li>
-<p data-path-to-node="3,3,0">Exploring the network using an OSC Query-enabled application.</p>
+<p>Exploring the network using an OSC Query-enabled application.</p>
 </li>
 </ul>
-<h3 data-path-to-node="4">OSC Query Support</h3>
-<p data-path-to-node="5">MadMapper fully supports the <strong data-path-to-node="5" data-index-in-node="29">OSC Query</strong> protocol. OSC Query acts as a dynamic network directory, allowing software to expose its entire OSC address space to the local network.</p>
-<p data-path-to-node="6">Because of this, you do not have to memorize or manually type out predefined addresses. You can use OSC Query-compatible software&mdash;such as the <strong data-path-to-node="6" data-index-in-node="142">OSC Query Browser</strong>, <strong data-path-to-node="6" data-index-in-node="161">Chataigne</strong>, or another copy of <strong data-path-to-node="6" data-index-in-node="175">MadMapper </strong>on another computer&mdash;to automatically discover MadMapper on your network. These external applications can actively browse MadMapper's available parameters, view current values, and instantly link commands to control MadMapper from outside sources.</p>
-<h5 data-path-to-node="7">OSC Routing &amp; Preferences</h5>
-<p data-path-to-node="8">To enable OSC Query, define your incoming and outgoing OSC network ports, or toggle network discovery, navigate to the <strong data-path-to-node="8" data-index-in-node="119">Preferences &gt; OSC / MIDI</strong> tab. It is crucial to ensure your external controllers and MadMapper are communicating over the correct ports (typically Port 8000 for incoming OSC data).</p>
-<p data-path-to-node="8">&nbsp;</p>
-<p data-path-to-node="8"><img class="retina" src="OSCQuery Browser.png" width="600" height="507" data-media-id="PmDpxRDimg"></p>
+<h3>OSC Query Support</h3>
+<p>MadMapper fully supports the <strong>OSC Query</strong> protocol. OSC Query acts as a dynamic network directory, allowing software to expose its entire OSC address space to the local network.</p>
+<p>Because of this, you do not have to memorize or manually type out predefined addresses. You can use OSC Query-compatible software&mdash;such as the <strong>OSC Query Browser</strong>, <strong>Chataigne</strong>, or another copy of <strong>MadMapper</strong> on another computer&mdash;to automatically discover MadMapper on your network. These external applications can actively browse MadMapper's available parameters, view current values, and instantly link commands to control MadMapper from outside sources.</p>
+<h5>OSC Routing &amp; Preferences</h5>
+<p>To enable OSC Query, define your incoming and outgoing OSC network ports, or toggle network discovery, navigate to the <strong>Preferences &gt; OSC / MIDI</strong> tab. It is crucial to ensure your external controllers and MadMapper are communicating over the correct ports (typically Port 8000 for incoming OSC data).</p>
+<p>&nbsp;</p>
+<p><img class="retina" src="OSCQuery Browser.png" width="600" height="507" data-media-id="PmDpxRDimg"></p>
+<hr>
+<h3>What Changed from MadMapper 6.0 / 6.1 to 6.2</h3>
+<p>Between MadMapper 6.0 and <a href="https://madmapper.com/news/madmapper-6-2" target="_blank" rel="noopener">6.2</a>, the Show Sequencer progressed from <strong>Timelines</strong> (v6.0) to <strong>Timelines / Scenes and Cues</strong> (v6.1) to <strong>Show Sequencer</strong> (v6.2). The roots <code>/media</code>, <code>/surfaces</code>, <code>/laser_surfaces</code>, <code>/fixtures</code>, <code>/outputs</code>, <code>/modules</code>, <code>/master</code>, and <code>/application</code> keep their names. MadMapper 6.2 automatically converts 6.0/6.1 project controls and automation tracks when opening a project, but addresses typed into external show controllers, TouchOSC layouts, or scripts must be updated manually.</p>
+<ul>
+<li>
+<p><strong>Renamed Root:</strong> <code>/timelines</code> &rarr; <code>/show</code></p>
+</li>
+<li>
+<p><strong>Columns are now Tasks:</strong> <code>/columns/...</code> &rarr; <code>/tasks/...</code>. In cell addresses, <code>col_&lt;N&gt;</code> &rarr; <code>task_&lt;N&gt;</code> and <code>col_current</code> &rarr; <code>task_current</code>.</p>
+</li>
+<li>
+<p><strong>Rows are now Lines:</strong> In cell addresses, <code>scene_row_&lt;M&gt;</code> &rarr; <code>scenes_&lt;M&gt;</code> and <code>cue_row_&lt;M&gt;</code> &rarr; <code>cues_&lt;M&gt;</code>. Navigation triggers follow: <code>..._column</code> &rarr; <code>..._task</code> and <code>..._row</code> &rarr; <code>..._line</code>.</p>
+</li>
+<li>
+<p><strong>Conductors Have Their Own Bank:</strong> A 6.0 bank held both a grid and a conductor. In 6.2, the conductor moves to its own bank named with a <code>_Conductor</code> suffix: <code>/timelines/&lt;bank&gt;/conductor/...</code> &rarr; <code>/show/&lt;bank&gt;_Conductor/conductor/...</code>. Grid banks no longer contain a conductor folder, and conductor banks have no grid addresses.</p>
+</li>
+<li>
+<p><strong>Removed Controls:</strong> <code>/application/preview/active_preview_group</code> and <code>/application/preview/preview_groups/&lt;group&gt;</code> were replaced by <code>/application/preview/mode/...</code> in 6.1.0. Since 6.2.0, module parameters marked as setup settings (such as Calendar Scheduler's <code>Target/Timeline_Bank</code> or MIDI Out's <code>Target/Device</code>) no longer expose OSC controls and must be set in the module's panel.</p>
+</li>
+<li>
+<p><strong>4-Value Parameter Vectors (6.2.0):</strong> Parameters with 4 values on media, surfaces and their FX, outputs, modules, and the master now expose <code>&lt;parameter&gt;/x</code>, <code>y</code>, <code>z</code>, <code>w</code>, and <code>xyzw</code>.</p>
+</li>
+</ul>
 <hr>
 <h3 dir="ltr">OSC Channels List</h3>
 <p dir="ltr">Understanding the basic data types is essential when sending OSC commands to MadMapper. Depending on the parameter, you will need to send a specific type of value:</p>
@@ -42,18 +65,18 @@
 <p dir="ltr" role="presentation">(nil) - No Argument: Requires no value. Simply sending the address acts as a trigger (e.g., restarting a clip).</p>
 </li>
 </ul>
-<p dir="ltr">Below is the consolidated list of MadMapper's internal OSC addresses.</p>
+<p dir="ltr">Below is the consolidated list of MadMapper 6.2's internal OSC addresses. Spaces in names become underscores.</p>
 <h4 dir="ltr">Application</h4>
 <p dir="ltr">System &amp; Session</p>
 <ul>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/application/exit (nil)</p>
+<p dir="ltr" role="presentation">/application/exit (nil) <em>(Follows Project Settings &gt; Expert; dynamically appears/disappears as Expert Mode is toggled)</em></p>
 </li>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/application/shutdown_computer (nil)</p>
+<p dir="ltr" role="presentation">/application/shutdown_computer (nil) <em>(Follows Expert Mode)</em></p>
 </li>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/application/restart_computer (nil)</p>
+<p dir="ltr" role="presentation">/application/restart_computer (nil) <em>(Follows Expert Mode)</em></p>
 </li>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/application/mad_light_recorder/start_recording (nil)</p>
@@ -65,7 +88,7 @@
 <p dir="ltr">View &amp; Interface</p>
 <ul>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/application/view/active_tab (STRING/INT)</p>
+<p dir="ltr" role="presentation">/application/view/active_tab (STRING/INT - Takes 0&ndash;6 in 6.2 for the added tab; 6.0 took 0&ndash;5)</p>
 </li>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/application/view/fullscreen (BOOL)</p>
@@ -77,7 +100,7 @@
 <p dir="ltr" role="presentation">/application/view/orientation (STRING/INT)</p>
 </li>
 </ul>
-<p dir="ltr">Preview Controls</p>
+<p dir="ltr">Preview Controls <em>(Replaced preview groups in 6.1.0)</em></p>
 <ul>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/application/preview/mode/output (BOOL)</p>
@@ -98,7 +121,7 @@
 <p dir="ltr">Media Management</p>
 <ul>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/application/media/add (STRING - File Path)</p>
+<p dir="ltr" role="presentation">/application/media/add (STRING - File Path; a path starting with <code>~/</code> resolves to the user's home folder)</p>
 </li>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/application/media/remove (STRING - File Name)</p>
@@ -211,7 +234,7 @@
 </li>
 </ul>
 <h4 dir="ltr">Media</h4>
-<p dir="ltr">Note: Replace [media_name] with the exact name of the file in your media bin (e.g., My_Video or Lines). Generative materials and shaders will expose their own unique parameters under their media name.</p>
+<p dir="ltr">Note: Replace [media_name] with the exact name of the file in your media bin (e.g., My_Video or Lines). Generative materials and shaders expose their own unique parameters under their media name.</p>
 <p dir="ltr">General Selection</p>
 <ul>
 <li dir="ltr" aria-level="1">
@@ -227,7 +250,7 @@
 <p dir="ltr" role="presentation">/media/previous (nil)</p>
 </li>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/media/per_type_selection/next_[media_type] (nil) (Options: generator, image, image_folder, isf, laser_generator, laser_material, live_input, material, montage, movie, quartz, syphon)</p>
+<p dir="ltr" role="presentation">/media/per_type_selection/next_[media_type] (nil) (Options: generator, image, image_folder, isf, laser_generator, laser_material, live_input, material, montage, movie, <strong>notch</strong> [Windows only, 6.2.0], quartz, syphon, <strong>touchdesigner</strong> [6.2.0])</p>
 </li>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/media/per_type_selection/previous_[media_type] (nil)</p>
@@ -247,14 +270,20 @@
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/media/[media_name]/restart (nil)</p>
 </li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/media/[media_name]/loop_end_frame (INT) <em>(Fixed in 6.2: sets the loop end frame rather than moving the playhead; <code>loop_end_frame</code> and <code>loop_end_sec</code> now default to the media's end)</em></p>
+</li>
 </ul>
 <p dir="ltr">Material/Generator Specific Parameters</p>
 <ul>
 <li dir="ltr" aria-level="1">
-<p dir="ltr" role="presentation">/media/[media_name]/[Parameter_Group]/[Parameter] (e.g., /media/Lines/Global/Line_Width or /media/Grid/Color/rgba). You can discover these custom paths by right-clicking the specific material parameter in MadMapper and selecting "Copy OSC Address".</p>
+<p dir="ltr" role="presentation">/media/[media_name]/[Parameter_Group]/[Parameter] (e.g., /media/Lines/Global/Line_Width or /media/Grid/Color/rgba). Parameters with 4 values also expose <code>/x</code>, <code>/y</code>, <code>/z</code>, <code>/w</code>, and <code>/xyzw</code>. Right-click any parameter in MadMapper and select "Copy OSC Address" to discover custom paths.</p>
 </li>
 </ul>
+<h4 dir="ltr">Surfaces</h4>
+<p dir="ltr">Note: In 6.2, the typo in <code>/surfaces/[name]/texturing_mode</code> has been corrected from <code>"Match Ouptut Geometry"</code> to <code>"Match Output Geometry"</code>. Update any scripts or external controllers sending this option by name.</p>
 <h4 dir="ltr">Modules</h4>
+<p dir="ltr">General Selection</p>
 <ul>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/modules/select (INT)</p>
@@ -267,6 +296,39 @@
 </li>
 <li dir="ltr" aria-level="1">
 <p dir="ltr" role="presentation">/modules/select_previous (nil)</p>
+</li>
+</ul>
+<p dir="ltr">New Modules (6.1.0 &ndash; 6.2.0)</p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[module]/... &mdash; Available for <strong>DMX To OSC</strong> and <strong>Macro</strong> (since 6.1.0), and <strong>MediaPipe</strong> and <strong>TouchDesigner</strong> (since 6.2.0). TouchDesigner modules expose their component's properties under <code>Properties/</code>. <em>(Note: Since 6.2.0, module parameters marked as setup settings no longer expose OSC controls and must be configured in the module panel.)</em></p>
+</li>
+</ul>
+<p dir="ltr">Show Sequencer Modules (Renamed in 6.2)</p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Automation]/Show/Show_Bank <em>(was Timeline/Timeline_Bank)</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Automation]/Show/Task, Line <em>(was Timeline/Column, Row)</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Automation]/Show/Start_Cue_Line, End_Cue_Line <em>(or Start_Scene_Line, End_Scene_Line when targeting Scenes; was Start_Row, End_Row)</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Automation]/Show/Start_Task, End_Task <em>(was Start_Column, End_Column)</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Automation]/Show/Target, Mode, Skip_Empty <em>(Target values: "Start Tasks in range", "Start specified Task")</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Scheduler, Show Startup, or Show Idle]/Target/Show_Bank <em>(was Timeline_Bank / Bank)</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Scheduler, Show Startup, or Show Idle]/Target/Item <em>(was Target/Timeline)</em></p>
+</li>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation">/modules/[Show Scheduler, Show Startup, or Show Idle]/Target/Type <em>(Since 6.2.2: <strong>Cell</strong> or <strong>Task</strong>; specifies what Item names)</em></p>
 </li>
 </ul>
 <h4 dir="ltr">Outputs</h4>
@@ -358,163 +420,367 @@
 <p dir="ltr" role="presentation">/outputs/DMX-Output-[1-X]/enabled (BOOL)</p>
 </li>
 </ul>
-<h4 data-path-to-node="2">Timelines &amp; Conductor</h4>
-<p data-path-to-node="3"><strong data-path-to-node="3" data-index-in-node="0">Global Timeline Actions</strong></p>
-<ul data-path-to-node="4">
+<h4>Show Sequencer &amp; Conductor (formerly Timelines)</h4>
+<p><em>Note: In the addresses below, replace <code>&lt;bank&gt;</code> with your Show bank name (e.g., <code>Bank-1</code>) or <code>selected</code> for the active bank.</em></p>
+<p><strong>Global Show Actions</strong></p>
+<ul>
 <li>
-<p data-path-to-node="4,0,0"><code data-path-to-node="4,0,0" data-index-in-node="0">/timelines/active_bank</code> (STRING)</p>
+<p><code>/show/active_bank</code> (STRING)</p>
 </li>
 <li>
-<p data-path-to-node="4,1,0"><code data-path-to-node="4,1,0" data-index-in-node="0">/timelines/Bank-[1-X]/select</code> (BOOL)</p>
+<p><code>/show/stop_all</code> (nil) <em>(Since 6.2.0: Stop all Scenes and Cues in every bank)</em></p>
 </li>
 <li>
-<p data-path-to-node="4,2,0"><code data-path-to-node="4,2,0" data-index-in-node="0">/timelines/Bank-[1-X]/setup</code> (BOOL)</p>
+<p><code>/show/&lt;bank&gt;/select</code> (BOOL)</p>
 </li>
 <li>
-<p data-path-to-node="4,3,0"><code data-path-to-node="4,3,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_name</code> (STRING)</p>
-</li>
-</ul>
-<p data-path-to-node="5"><strong data-path-to-node="5" data-index-in-node="0">Timeline Editor</strong></p>
-<ul data-path-to-node="6">
-<li>
-<p data-path-to-node="6,0,0"><code data-path-to-node="6,0,0" data-index-in-node="0">/timelines/editor/[play, pause, record, loop]</code> (BOOL)</p>
+<p><code>/show/&lt;bank&gt;/stop_all</code> (nil) <em>(Since 6.2.0: Stop all Scenes and Cues of a grid bank)</em></p>
 </li>
 <li>
-<p data-path-to-node="6,1,0"><code data-path-to-node="6,1,0" data-index-in-node="0">/timelines/editor/stop</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;/setup</code> (STRING - Read-only JSON of the bank's content, since 6.1.0)</p>
 </li>
 <li>
-<p data-path-to-node="6,2,0"><code data-path-to-node="6,2,0" data-index-in-node="0">/timelines/editor/reenable_automation</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;/by_name/&lt;name&gt;/...</code> (Controls for a specific Scene or Cue by name)</p>
 </li>
 <li>
-<p data-path-to-node="6,3,0"><code data-path-to-node="6,3,0" data-index-in-node="0">/timelines/editor/go_to_next_frame</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="6,4,0"><code data-path-to-node="6,4,0" data-index-in-node="0">/timelines/editor/go_to_previous_frame</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="6,5,0"><code data-path-to-node="6,5,0" data-index-in-node="0">/timelines/editor/go_to_next_marker</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="6,6,0"><code data-path-to-node="6,6,0" data-index-in-node="0">/timelines/editor/go_to_previous_marker</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;/by_name/&lt;name&gt;/&lt;audio_track&gt;/audio_gain</code> (FLOAT 0&ndash;4, since 6.1.3)</p>
 </li>
 </ul>
-<p data-path-to-node="7"><strong data-path-to-node="7" data-index-in-node="0">Master Conductor Controls</strong></p>
-<ul data-path-to-node="8">
+<p><strong>Show Editor Transport</strong></p>
+<ul>
 <li>
-<p data-path-to-node="8,0,0"><code data-path-to-node="8,0,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/[play, pause, loop_enabled]</code> (BOOL)</p>
+<p><code>/show/editor/[play, pause, record, loop]</code> (BOOL)</p>
 </li>
 <li>
-<p data-path-to-node="8,1,0"><code data-path-to-node="8,1,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/[stop, play_from_beginning]</code> (nil)</p>
+<p><code>/show/editor/stop</code> (nil)</p>
 </li>
 <li>
-<p data-path-to-node="8,2,0"><code data-path-to-node="8,2,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/position</code> (FLOAT)</p>
+<p><code>/show/editor/reenable_automation</code> (nil)</p>
 </li>
 <li>
-<p data-path-to-node="8,3,0"><code data-path-to-node="8,3,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/speed</code> (FLOAT)</p>
+<p><code>/show/editor/go_to_next_frame</code> (nil)</p>
 </li>
 <li>
-<p data-path-to-node="8,4,0"><code data-path-to-node="8,4,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/loop_start</code> (FLOAT)</p>
+<p><code>/show/editor/go_to_previous_frame</code> (nil)</p>
 </li>
 <li>
-<p data-path-to-node="8,5,0"><code data-path-to-node="8,5,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/loop_end</code> (FLOAT)</p>
+<p><code>/show/editor/go_to_next_marker</code> (nil)</p>
 </li>
 <li>
-<p data-path-to-node="8,6,0"><code data-path-to-node="8,6,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/go_to_next_marker</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="8,7,0"><code data-path-to-node="8,7,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/go_to_previous_marker</code> (nil)</p>
+<p><code>/show/editor/go_to_previous_marker</code> (nil)</p>
 </li>
 </ul>
-<p data-path-to-node="9"><strong data-path-to-node="9" data-index-in-node="0">Conductor Markers</strong></p>
-<ul data-path-to-node="10">
+<p><strong>Master Conductor Controls</strong> <em>(In 6.2, each Conductor lives in its own bank with a <code>_Conductor</code> suffix)</em></p>
+<ul>
 <li>
-<p data-path-to-node="10,0,0"><code data-path-to-node="10,0,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/markers/go_to_marker_by_name</code> (STRING)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/[play, pause, loop_enabled]</code> (BOOL)</p>
 </li>
 <li>
-<p data-path-to-node="10,1,0"><code data-path-to-node="10,1,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/markers/[MarkerName]/enabled</code> (BOOL)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/[stop, play_from_beginning]</code> (nil)</p>
 </li>
 <li>
-<p data-path-to-node="10,2,0"><code data-path-to-node="10,2,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/markers/[MarkerName]/[go, go_and_play, actions]</code> (nil)</p>
-</li>
-</ul>
-<p data-path-to-node="11"><strong data-path-to-node="11" data-index-in-node="0">Conductor Montage Parameters</strong></p>
-<ul data-path-to-node="12">
-<li>
-<p data-path-to-node="12,0,0"><code data-path-to-node="12,0,0" data-index-in-node="0">/timelines/Bank-[1-X]/conductor/Montage-[1-X]/[Media_Name]/[Property]</code> <em data-path-to-node="12,0,0" data-index-in-node="70">(e.g., <code data-path-to-node="12,0,0" data-index-in-node="77">/timelines/Bank-1/conductor/Montage-1/My_Video/Scale</code>)</em></p>
-</li>
-</ul>
-<p data-path-to-node="13"><strong data-path-to-node="13" data-index-in-node="0">Column Execution</strong></p>
-<ul data-path-to-node="14">
-<li>
-<p data-path-to-node="14,0,0"><code data-path-to-node="14,0,0" data-index-in-node="0">/timelines/Bank-[1-X]/columns/start_by_number</code> (INT)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/position</code> (FLOAT)</p>
 </li>
 <li>
-<p data-path-to-node="14,1,0"><code data-path-to-node="14,1,0" data-index-in-node="0">/timelines/Bank-[1-X]/columns/start_next</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/speed</code> (FLOAT)</p>
 </li>
 <li>
-<p data-path-to-node="14,2,0"><code data-path-to-node="14,2,0" data-index-in-node="0">/timelines/Bank-[1-X]/columns/start_previous</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/loop_start</code> (FLOAT - seconds, since 6.1.0)</p>
 </li>
 <li>
-<p data-path-to-node="14,3,0"><code data-path-to-node="14,3,0" data-index-in-node="0">/timelines/Bank-[1-X]/columns/[1-16]</code> (BOOL - Triggers specific column)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/loop_end</code> (FLOAT - seconds, since 6.1.0)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/go_to_next_marker</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/go_to_previous_marker</code> (nil)</p>
 </li>
 </ul>
-<p data-path-to-node="15"><strong data-path-to-node="15" data-index-in-node="0">Cue Matrix (Grid Execution)</strong> <em data-path-to-node="15" data-index-in-node="28">Note: Replace <code data-path-to-node="15" data-index-in-node="42">[1-16]</code> with your Column/Cell number, and <code data-path-to-node="15" data-index-in-node="83">[1-32]</code> with your Row number. You can also use <code data-path-to-node="15" data-index-in-node="129">col_current</code> to target the currently active column.</em></p>
-<ul data-path-to-node="16">
+<p><strong>Conductor Markers</strong></p>
+<ul>
 <li>
-<p data-path-to-node="16,0,0"><code data-path-to-node="16,0,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/start_cell_on_next_column</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/markers/go_to_marker_by_name</code> (STRING)</p>
 </li>
 <li>
-<p data-path-to-node="16,1,0"><code data-path-to-node="16,1,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/start_cell_on_previous_column</code> (nil)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/markers/[MarkerName]/enabled</code> (BOOL)</p>
 </li>
 <li>
-<p data-path-to-node="16,2,0"><code data-path-to-node="16,2,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/start_cell_on_next_row</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="16,3,0"><code data-path-to-node="16,3,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/start_cell_on_previous_row</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="16,4,0"><code data-path-to-node="16,4,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/[play, pause, loop_enabled]</code> (BOOL)</p>
-</li>
-<li>
-<p data-path-to-node="16,5,0"><code data-path-to-node="16,5,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/[stop, play_from_beginning, update]</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="16,6,0"><code data-path-to-node="16,6,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/[go_to_next_marker, go_to_previous_marker]</code> (nil)</p>
-</li>
-<li>
-<p data-path-to-node="16,7,0"><code data-path-to-node="16,7,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/fade_time</code> (FLOAT)</p>
-</li>
-<li>
-<p data-path-to-node="16,8,0"><code data-path-to-node="16,8,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/position</code> (FLOAT)</p>
-</li>
-<li>
-<p data-path-to-node="16,9,0"><code data-path-to-node="16,9,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/loop_start</code> (FLOAT)</p>
-</li>
-<li>
-<p data-path-to-node="16,10,0"><code data-path-to-node="16,10,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/loop_end</code> (FLOAT)</p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/markers/[MarkerName]/[go, go_and_play, actions]</code> (nil)</p>
 </li>
 </ul>
-<p data-path-to-node="17"><em data-path-to-node="17" data-index-in-node="0">(Scenes use the identical structure to cues, mapped as <code data-path-to-node="17" data-index-in-node="55">scene_row_1</code>)</em></p>
-<ul data-path-to-node="18">
+<p><strong>Conductor Montage Parameters</strong></p>
+<ul>
 <li>
-<p data-path-to-node="18,0,0"><code data-path-to-node="18,0,0" data-index-in-node="0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/scene_row_1/[play, stop, position, etc.]</code></p>
+<p><code>/show/&lt;bank&gt;_Conductor/conductor/Montage-[1-X]/[Media_Name]/[Property]</code> <em>(e.g., <code>/show/Bank-1_Conductor/conductor/Montage-1/My_Video/Scale</code>)</em></p>
+</li>
+</ul>
+<p><strong>Task Execution (formerly Columns)</strong></p>
+<ul>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/go</code> (nil) <em>(Since 6.2.0: GO &mdash; run the next Task)</em></p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/start_by_number</code> (INT 1&ndash;256)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/start_next</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/start_previous</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/by_number/&lt;N&gt;/start</code> (BOOL - Listed when the grid's exclusivity mode is Task, called Horizontal in 6.0)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/by_name/&lt;task&gt;/start</code> (nil) <em>(Since 6.2.0: Start a Task by name)</em></p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/tasks/by_name/&lt;task&gt;/alternate_next/&lt;target_task&gt;</code> (nil) <em>(Since 6.2.0: While that Task runs, go to this alternate next Task. Also available under <code>tasks/by_number/&lt;N&gt;/</code>)</em></p>
+</li>
+</ul>
+<p><strong>Cue &amp; Scene Matrix (Grid Execution)</strong> <em>Note: Replace <code>&lt;N&gt;</code> with your Task number and <code>&lt;M&gt;</code> with your Line number (both counted from 1). You can also use <code>task_current</code> to target the currently active Task.</em></p>
+<ul>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/start_cell_on_next_task</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/start_cell_on_previous_task</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/start_cell_on_next_line</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/start_cell_on_previous_line</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/[play, pause, loop_enabled]</code> (BOOL)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/[stop, play_from_beginning, update]</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/[go_to_next_marker, go_to_previous_marker]</code> (nil)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/fade_time</code> (FLOAT)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/position</code> (FLOAT)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/loop_start</code> (FLOAT - seconds, since 6.1.0)</p>
+</li>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/cues_&lt;M&gt;/loop_end</code> (FLOAT - seconds, since 6.1.0)</p>
+</li>
+</ul>
+<p><em>(Scenes use the identical structure to cues, mapped as <code>scenes_&lt;M&gt;</code>)</em></p>
+<ul>
+<li>
+<p><code>/show/&lt;bank&gt;/by_cell/task_&lt;N_OR_current&gt;/scenes_&lt;M&gt;/[play, stop, position, loop_start, loop_end, etc.]</code></p>
 </li>
 </ul>
 <p>&nbsp;</p>
-<p><strong data-path-to-node="19,0" data-index-in-node="0">Note on Grid Exclusivity &amp; Transitions:</strong> MadMapper enforces grid exclusivity per row. If you start a new Scene, Cue, or Timeline on a specific row (e.g., Row 1), any currently playing Timeline on that identical row will be automatically stopped.</p>
-<blockquote data-path-to-node="19">
-<p data-path-to-node="19,1">However, if your newly triggered Timeline has a <strong data-path-to-node="19,1" data-index-in-node="48">Fade Time</strong> (transition duration) set:</p>
-<ul data-path-to-node="19,2">
+<p><strong>Note on Grid Exclusivity &amp; Transitions:</strong> MadMapper enforces grid exclusivity per line (row). If you start a new Scene, Cue, or Task on a specific line (e.g., Line 1), any currently playing item on that identical line will be automatically stopped.</p>
+<blockquote>
+<p>However, if your newly triggered Scene or Cue has a <strong>Fade Time</strong> (transition duration) set:</p>
+<ul>
 <li>
-<p data-path-to-node="19,2,0,0"><strong data-path-to-node="19,2,0,0" data-index-in-node="0">Audio &amp; Montage Crossfades:</strong> Any audio or montage tracks running in the "killed" Timeline will gracefully fade out over the transition duration of the newly started Timeline.</p>
+<p><strong>Audio &amp; Montage Crossfades:</strong> Any audio or montage tracks running in the stopped item will gracefully fade out over the transition duration of the newly started item.</p>
 </li>
 <li>
-<p data-path-to-node="19,2,1,0">For example, if you trigger a Timeline with a 3-second fade time on a row where an audio clip is already playing, MadMapper will automatically execute a 3-second crossfade (fading out the old audio while fading in the new).</p>
+<p>For example, if you trigger a Cue with a 3-second fade time on a line where an audio clip is already playing, MadMapper will automatically execute a 3-second crossfade (fading out the old audio while fading in the new).</p>
 </li>
 <li>
-<p data-path-to-node="19,2,2,0"><strong data-path-to-node="19,2,2,0" data-index-in-node="0">Continuous Playback:</strong> The previously running Timeline will actually continue its playback internally strictly for the duration of that transition fade, ensuring a seamless visual blend for any active montage tracks.</p>
+<p><strong>Continuous Playback:</strong> The previously running item will continue its playback internally strictly for the duration of that transition fade, ensuring a seamless visual blend for any active montage tracks.</p>
 </li>
 </ul>
 </blockquote>
-<p>&nbsp;</p>
+<h3 dir="ltr" data-path-to-node="1">Legacy Routing Reference (MadMapper 6.0 &amp; 6.1)</h3>
+<p dir="ltr" data-path-to-node="2">If you are still running MadMapper 6.0 or 6.1&mdash;or need to translate an older TouchOSC layout, show controller template, or script&mdash;use the reference below. When you open a 6.0/6.1 project in MadMapper 6.2, MadMapper automatically converts its internal controls and automation tracks, but external OSC addresses must be updated manually.</p>
+<p dir="ltr" data-path-to-node="3">6.0 / 6.1 to 6.2 Address Migration Table</p>
+<ul dir="ltr" data-path-to-node="4">
+<li>
+<p dir="ltr" data-path-to-node="4,0,0">/timelines/active_bank -&gt; /show/active_bank (Bank name)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,1,0">/timelines//select -&gt; /show//select</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,2,0">/timelines//by_name//... -&gt; /show//by_name//...</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,3,0">/timelines//conductor/... -&gt; /show/_Conductor/conductor/... (The conductor's own bank)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,4,0">/timelines//by_cell/col_/scene_row_/... -&gt; /show//by_cell/task_/scenes_/...</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,5,0">/timelines//by_cell/col_/cue_row_/... -&gt; /show//by_cell/task_/cues_/...</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,6,0">/timelines//by_cell/col_current/... -&gt; /show//by_cell/task_current/... (Current Task)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,7,0">/timelines//by_cell/start_cell_on_next_column, start_cell_on_previous_column -&gt; /show//by_cell/start_cell_on_next_task, start_cell_on_previous_task</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,8,0">/timelines//by_cell/start_cell_on_next_row, start_cell_on_previous_row -&gt; /show//by_cell/start_cell_on_next_line, start_cell_on_previous_line</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,9,0">/timelines//columns/ -&gt; /show//tasks/by_number//start (Listed when exclusivity mode is Task, called Horizontal in 6.0)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,10,0">/timelines//columns/start_by_number -&gt; /show//tasks/start_by_number (Integer 1-256)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,11,0">/timelines//columns/start_next, start_previous -&gt; /show//tasks/start_next, start_previous</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,12,0">/timelines/editor/... -&gt; /show/editor/... (Show editor transport)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,13,0">/modules//Timeline/Timeline_Bank -&gt; /modules//Show/Show_Bank (The module instance keeps its name)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,14,0">/modules//Timeline/Column, Row -&gt; /modules//Show/Task, Line</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,15,0">/modules//Timeline/Start_Row, End_Row -&gt; /modules//Show/Start_Cue_Line, End_Cue_Line (Start_Scene_Line, End_Scene_Line when target is Scenes)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,16,0">/modules//Timeline/Start_Column, End_Column -&gt; /modules//Show/Start_Task, End_Task</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,17,0">/modules//Timeline/Target, Mode, Skip_Empty -&gt; /modules//Show/Target, Mode, Skip_Empty ("Start Columns in range" -&gt; "Start Tasks in range"; "Start specified Column" -&gt; "Start specified Task")</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,18,0">/modules//Target/Timeline_Bank -&gt; /modules//Target/Show_Bank</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,19,0">/modules/&lt;Startup/Idle Timeline&gt;/Target/Bank -&gt; /modules/&lt;Show Startup/Idle&gt;/Target/Show_Bank</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="4,20,0">/modules/&lt;Timeline Idle Scheduler, Startup or&gt;/Target/Timeline -&gt; /modules/&lt;Show Idle Scheduler, Startup or&gt;/Target/Item (New Target/Type: Cell or Task says what Item names)</p>
+</li>
+</ul>
+<p dir="ltr" data-path-to-node="5">Legacy 6.0 / 6.1 Routing Examples (/timelines/...)</p>
+<p dir="ltr" data-path-to-node="6">Global Timeline Actions (6.0 / 6.1)</p>
+<ul dir="ltr" data-path-to-node="7">
+<li>
+<p dir="ltr" data-path-to-node="7,0,0">/timelines/active_bank (STRING)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="7,1,0">/timelines/Bank-[1-X]/select (BOOL)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="7,2,0">/timelines/Bank-[1-X]/setup (BOOL)</p>
+</li>
+<li>
+<p data-path-to-node="7,3,0">/timelines/Bank-[1-X]/by_name (STRING)</p>
+</li>
+</ul>
+<p dir="ltr" data-path-to-node="8">Timeline Editor (6.0 / 6.1)</p>
+<ul dir="ltr" data-path-to-node="9">
+<li>
+<p dir="ltr" data-path-to-node="9,0,0">/timelines/editor/[play, pause, record, loop] (BOOL)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="9,1,0">/timelines/editor/stop (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="9,2,0">/timelines/editor/reenable_automation (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="9,3,0">/timelines/editor/go_to_next_frame (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="9,4,0">/timelines/editor/go_to_previous_frame (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="9,5,0">/timelines/editor/go_to_next_marker (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="9,6,0">/timelines/editor/go_to_previous_marker (nil)</p>
+</li>
+</ul>
+<p dir="ltr" data-path-to-node="10">Master Conductor Controls (6.0 / 6.1)</p>
+<ul dir="ltr" data-path-to-node="11">
+<li>
+<p dir="ltr" data-path-to-node="11,0,0">/timelines/Bank-[1-X]/conductor/[play, pause, loop_enabled] (BOOL)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,1,0">/timelines/Bank-[1-X]/conductor/[stop, play_from_beginning] (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,2,0">/timelines/Bank-[1-X]/conductor/position (FLOAT)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,3,0">/timelines/Bank-[1-X]/conductor/speed (FLOAT)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,4,0">/timelines/Bank-[1-X]/conductor/loop_start (FLOAT)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,5,0">/timelines/Bank-[1-X]/conductor/loop_end (FLOAT)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,6,0">/timelines/Bank-[1-X]/conductor/go_to_next_marker (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,7,0">/timelines/Bank-[1-X]/conductor/go_to_previous_marker (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,8,0">/timelines/Bank-[1-X]/conductor/markers/go_to_marker_by_name (STRING)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,9,0">/timelines/Bank-[1-X]/conductor/markers/[MarkerName]/enabled (BOOL)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,10,0">/timelines/Bank-[1-X]/conductor/markers/[MarkerName]/[go, go_and_play, actions] (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="11,11,0">/timelines/Bank-[1-X]/conductor/Montage-[1-X]/[Media_Name]/[Property]</p>
+</li>
+</ul>
+<p dir="ltr" data-path-to-node="12">Column &amp; Cue Matrix Execution (6.0 / 6.1)</p>
+<ul dir="ltr" data-path-to-node="13">
+<li>
+<p dir="ltr" data-path-to-node="13,0,0">/timelines/Bank-[1-X]/columns/start_by_number (INT)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,1,0">/timelines/Bank-[1-X]/columns/start_next (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,2,0">/timelines/Bank-[1-X]/columns/start_previous (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,3,0">/timelines/Bank-[1-X]/columns/[1-16] (BOOL)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,4,0">/timelines/Bank-[1-X]/by_cell/start_cell_on_next_column (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,5,0">/timelines/Bank-[1-X]/by_cell/start_cell_on_previous_column (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,6,0">/timelines/Bank-[1-X]/by_cell/start_cell_on_next_row (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,7,0">/timelines/Bank-[1-X]/by_cell/start_cell_on_previous_row (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,8,0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/[play, pause, loop_enabled] (BOOL)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,9,0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/[stop, play_from_beginning, update] (nil)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,10,0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/cue_row_[1-32]/[fade_time, position, loop_start, loop_end] (FLOAT)</p>
+</li>
+<li>
+<p dir="ltr" data-path-to-node="13,11,0">/timelines/Bank-[1-X]/by_cell/col_[1-16_OR_current]/scene_row_1/[play, stop, position, etc.]</p>
+</li>
+</ul>
 <p>&nbsp;</p>

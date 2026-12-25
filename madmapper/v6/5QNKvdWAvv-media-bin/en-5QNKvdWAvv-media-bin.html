@@ -6,7 +6,7 @@
 <p>&nbsp;</p>
 <p><img src="MadMapper Media 2.png" width="400" height="46" data-media-id="2nHXzAdgkM"></p>
 <div class="alert-banner-notes">
-<p><a class="int-link" href="keyboard-shortcuts" data-page-suid="Ud4azT40ng" data-product-slug="madmapper" data-product-version="6">Keyboard shortcut</a>: Cmd + 1 unless <strong>Seprate Media Tab</strong> has been enabled.</p>
+<p><a class="int-link" href="keyboard-shortcuts" data-page-suid="Ud4azT40ng" data-product-slug="madmapper" data-product-version="6">Keyboard shortcut</a>: Cmd + 1 unless <strong>Separate Media Tab</strong> has been enabled.</p>
 </div>
 <div class="alert-banner-tips">
 <p><strong>MadMapper</strong>'s top menu &gt; View &gt; <strong>Separate Media Tab</strong> allows you to move the Media Pool to the&nbsp;<strong>right side</strong> of the software interface.</p>
@@ -18,7 +18,7 @@
 <p><img src="MadMapper Media Add Media.png" width="100" height="100" data-media-id="4YqN7mZVyV"></p>
 <div class="alert-banner-notes">
 <p>You can also <strong>drag and drop</strong> your media into the pool.</p>
-<p>Or even directly into one of your&nbsp;<strong>Timelines</strong>.</p>
+<p>Or even directly into one of your&nbsp;<strong>Show Sequencer</strong> banks <em>(formerly Timelines)</em>.</p>
 </div>
 <div class="alert-banner-notes">
 <p class="p1">Remove a media from the pool at any time with the&nbsp;<strong>Delete</strong> key.</p>
@@ -96,6 +96,17 @@
 <div class="alert-banner-notes">
 <p class="p2"><a href="https://en.wikipedia.org/wiki/Quartz_Composer" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Quartz_Composer</a></p>
 </div>
+<h4>Notch Blocks <em>(New in 6.2 &mdash; Windows only)</em></h4>
+<p class="p1">MadMapper 6.2 introduces native support for <strong>Notch Blocks</strong>, allowing you to load real-time Notch VFX blocks directly into your Media Bin and expose their parameters for live control and automation.</p>
+<div class="alert-banner-warning">
+<p class="p1">Notch Block media is supported on <strong>Windows only</strong>.</p>
+</div>
+<h4>TouchDesigner <em>(New in 6.2)</em></h4>
+<p class="p1">In addition to routing video via Syphon/Spout or NDI, MadMapper 6.2 supports native <strong>TouchDesigner</strong> media directly inside the Media Bin. When used with the TouchDesigner module, exposed component properties appear automatically under <code>Properties/</code> for direct parameter control and OSC mapping.</p>
+<p class="p1"><img class="retina" src="TouchDesigner Module.png" width="300" height="647" data-media-id="SnxlDoQHF6"></p>
+<div class="alert-banner-warning">
+<p class="p1">A valid / paid TouchDesigner license is required to use the TouchEngine.&nbsp; A "free" Non-Commercial license will not work.</p>
+</div>
 <h4>Images</h4>
 <p><img src="MadMapper Media Images.png" width="400" height="148" data-media-id="fG9sK1O90f"></p>
 <p class="p1">&nbsp;</p>
@@ -108,7 +119,7 @@
 <p data-path-to-node="7"><strong data-path-to-node="7" data-index-in-node="0">Supported Video Containers:</strong>&nbsp;<code data-path-to-node="7" data-index-in-node="28">mov</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="33">mpeg</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="39">mpg</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="44">mp4</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="49">m4v</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="54">mkv</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="59">avi</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="64">wmv</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="69">asf</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="74">gif</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="79">mts</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="84">ts</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="88">h264</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="94">flv</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="99">dnxhd</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="106">m2ts</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="112">vob</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="117">dv</code>,&nbsp;<code data-path-to-node="7" data-index-in-node="121">webm</code></p>
 <p class="p1">Playback performance may vary depending on codec/resolution. <em>See <a class="int-link" href="media-formats-and-video-codecs" data-page-suid="tMnKdgps9e" data-product-slug="madmapper" data-product-version="6"><strong>Media Formats &amp; Video Codecs</strong></a> for more details.</em></p>
 <div class="alert-banner-notes">
-<p class="p1">Preferred coded are <strong>HAP</strong> (for scrubbing) or <strong>H264</strong> (for linear forward playback). <em>See Video Engine &amp; Codecs documentation for more details</em>.</p>
+<p class="p1">Preferred codecs are <strong>HAP</strong> (for scrubbing) or <strong>H264</strong> (for linear forward playback). <em>See Video Engine &amp; Codecs documentation for more details</em>.</p>
 </div>
 <h4>Images Folders</h4>
 <p><img src="MadMapper Media Image Folder.png" width="400" height="149" data-media-id="EBpt2ofPJj"></p>
@@ -128,6 +139,9 @@
 <div class="alert-banner-notes">
 <p class="p2">https://spout.zeal.co</p>
 </div>
+<h4>Web Media &amp; Window Grabber <em>(New in 6.2)</em></h4>
+<p class="p1">MadMapper 6.2 adds <strong>Web Media</strong> and <strong>Window Grabber</strong> sources so you can bring live web pages and open application windows directly into your Media Bin without external capture tools.</p>
+<p class="p1"><em><img src="Web Media Window Grabber.webp" width="800" height="377" data-media-id="ICBx2yNQ1N"></em></p>
 <h4>Live Input</h4>
 <p><img src="MadMapper Media Live Input.png" width="400" height="149" data-media-id="tPncRILwtc"></p>
 <p class="p1">&nbsp;</p>
@@ -144,7 +158,7 @@
 <h4>Montages</h4>
 <p class="p1"><img src="MadMapper Media Inspector 2.png" width="400" height="108" data-media-id="n5cdtn3nvA"></p>
 <p class="p1">&nbsp;</p>
-<p class="p1">The Montages category displays your <strong>Timeline</strong> montages.</p>
+<p class="p1">The Montages category displays your <strong>Show Sequencer</strong> montages <em>(formerly Timelines)</em>.</p>
 <p class="p1">&nbsp;</p>
 <h3 data-path-to-node="0">Media Inspector</h3>
 <p data-path-to-node="1">The Media Inspector, located below the Media Bin, allows you to access a wealth of information, settings, and parameters specifically tailored to the media currently selected in your library.</p>
@@ -200,8 +214,20 @@
 <p data-path-to-node="13,3,0"><strong data-path-to-node="13,3,0" data-index-in-node="0">Audio Routing:</strong> If the video contains an audio track, you can toggle the audio on/off, route it to a specific device, adjust the volume, and link the audio level directly to the opacity of the surface it is mapped to.</p>
 </li>
 <li>
-<p data-path-to-node="13,4,0"><strong data-path-to-node="13,4,0" data-index-in-node="0">Engine Settings:</strong> Toggle <strong data-path-to-node="13,4,0" data-index-in-node="24">Use Hardware Acceleration if possible</strong> and view the active video player backend (e.g., FFMPEG Player). You can also manually assign the Color Profile.</p>
+<p data-path-to-node="13,4,0"><strong data-path-to-node="13,4,0" data-index-in-node="0">Subtitle Support <em>(New in 6.2)</em>:</strong> Play subtitles embedded directly inside <strong>MKV</strong> files or load external <strong>SRT</strong> files (import via <strong>File &gt; Import Media</strong> or drag-and-drop into the <strong>Movies</strong> category). Subtitles can be displayed directly in the video player or as a separate visual, with full parameter access and support for playing back multiple subtitles at the same time.</p>
 </li>
+<li>
+<p data-path-to-node="13,5,0"><strong data-path-to-node="13,5,0" data-index-in-node="0">Engine Settings:</strong> Toggle <strong data-path-to-node="13,5,0" data-index-in-node="24">Use Hardware Acceleration if possible</strong> and view the active video player backend (e.g., FFMPEG Player). You can also manually assign the Color Profile.</p>
+</li>
+</ul>
+<h4>Subtitles Inspector <em>(New in 6.2)</em></h4>
+<p><img src="Subtitles NeverEnough.png" width="800" height="472" data-media-id="YyucFWkZlL"></p>
+<p>When using subtitles&mdash;either embedded inside an <strong>MKV</strong> file or loaded as an external <strong>SRT</strong> file&mdash;the inspector exposes controls for timing, resolution, and typography:</p>
+<ul>
+<li><strong>Source &amp; Track:</strong> Select the media source and choose which embedded subtitle track to display.</li>
+<li><strong>Time Offset:</strong> Fine-tune subtitle sync forward or backward relative to the video.</li>
+<li><strong>Width &amp; Height:</strong> Set the internal rendering dimensions for the subtitle texture (e.g., <code>1920 &times; 200</code>).</li>
+<li><strong>Font Styling:</strong> Customize the font family, adjust mode, size, weight, horizontal/vertical alignment, wrap mode, italic toggle, text direction, and outline width.</li>
 </ul>
 <h4 data-path-to-node="14">Image Folder Inspector</h4>
 <p data-path-to-node="15"><img class="retina" src="Image Player Inspector.png" width="400" height="781" data-media-id="3GH8TPemUY"></p>

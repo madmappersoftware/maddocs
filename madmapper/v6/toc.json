@@ -80,7 +80,7 @@
             "pageType": "empty",
             "minorVersion": "6",
             "subpage": [],
-            "publish": true,
+            "publish": false,
             "breadcrumb": "1. Introduction > What is MadMapper? > What's New"
           }
         ],
@@ -217,7 +217,7 @@
         "pageType": "empty",
         "minorVersion": "6",
         "subpage": [],
-        "publish": true,
+        "publish": false,
         "breadcrumb": "1. Introduction > 2. The Interface > 3. Media"
       },
       {
@@ -389,7 +389,7 @@
         "pageType": "empty",
         "minorVersion": "0",
         "subpage": [],
-        "publish": true,
+        "publish": false,
         "breadcrumb": "1. Introduction > 2. The Interface > 3. Media > 4. Surfaces > 5. DMX & LED Mapping"
       },
       {
@@ -612,7 +612,17 @@
         "pageSlug": "timelines-overview-and-the-conductor",
         "pageType": "empty",
         "minorVersion": "0",
-        "subpage": [],
+        "subpage": [
+          {
+            "pageSuid": "aDxe8yQhnW",
+            "pageTitle": "Show Sequencer & Task List",
+            "pageSlug": "show-sequencer-and-task-list",
+            "pageType": "empty",
+            "minorVersion": "0",
+            "subpage": [],
+            "publish": false
+          }
+        ],
         "publish": true,
         "breadcrumb": "1. Introduction > 2. The Interface > 3. Media > 4. Surfaces > 5. DMX & LED Mapping > 6. Outputs > 7. Laser MadLaser > 9. Master Settings > 10. Timelines"
       },
@@ -694,8 +704,35 @@
         "pageType": "empty",
         "minorVersion": "0",
         "subpage": [],
-        "publish": true,
+        "publish": false,
         "breadcrumb": "1. Introduction > 2. The Interface > 3. Media > 4. Surfaces > 5. DMX & LED Mapping > 6. Outputs > 7. Laser MadLaser > 9. Master Settings > 10. Timelines > 11. Live Performance & Control"
+      },
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageTitle": "TouchDesigner Integration",
+        "pageSlug": "touchdesigner-integration",
+        "pageType": "empty",
+        "minorVersion": "0",
+        "subpage": [],
+        "publish": false
+      },
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageTitle": "MediaPipe Integration",
+        "pageSlug": "mediapipe-integration",
+        "pageType": "empty",
+        "minorVersion": "0",
+        "subpage": [],
+        "publish": false
+      },
+      {
+        "pageSuid": "XYhpcyx9qd",
+        "pageTitle": "Notch Block Integration",
+        "pageSlug": "notch-block-integration",
+        "pageType": "empty",
+        "minorVersion": "0",
+        "subpage": [],
+        "publish": false
       }
     ],
     "publish": true,
@@ -920,12 +957,12 @@
       },
       {
         "pageSuid": "vsJMXMbDlD",
-        "pageTitle": "Audio Routing",
-        "pageSlug": "audio-routing",
+        "pageTitle": "Audio Routing, Multi-Channel Sound Cards & Audio FX",
+        "pageSlug": "audio-routing-multi-channel-sound-cards-and-audio-fx",
         "pageType": "empty",
         "minorVersion": "0",
         "subpage": [],
-        "publish": true,
+        "publish": false,
         "breadcrumb": "1. Introduction > 2. The Interface > 3. Media > 4. Surfaces > 5. DMX & LED Mapping > 6. Outputs > 7. Laser MadLaser > 9. Master Settings > 10. Timelines > 11. Live Performance & Control > 12. Advanced > 13. Setup & Installation > 14. Technical Notes"
       }
     ],
@@ -1009,7 +1046,7 @@
     "pageType": "empty",
     "minorVersion": "0",
     "subpage": [],
-    "publish": true,
+    "publish": false,
     "breadcrumb": "1. Introduction > 2. The Interface > 3. Media > 4. Surfaces > 5. DMX & LED Mapping > 6. Outputs > 7. Laser MadLaser > 9. Master Settings > 10. Timelines > 11. Live Performance & Control > 12. Advanced > 13. Setup & Installation > 14. Technical Notes > 15. Troubleshooting"
   }
 ]
