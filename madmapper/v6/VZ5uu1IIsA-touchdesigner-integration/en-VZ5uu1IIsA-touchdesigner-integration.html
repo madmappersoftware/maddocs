@@ -1,0 +1,135 @@
+<h1>TouchDesigner Integration</h1>
+<p>Starting in <strong>MadMapper 6.2</strong>, you can load TouchDesigner components (<code>.tox</code> files) directly inside MadMapper using the dedicated <strong>TouchDesigner</strong> module powered by <strong>TouchEngine</strong>. Exposed component parameters appear automatically inside the module inspector under <strong>Properties</strong>, and every <strong>Out TOP</strong> inside the component becomes a native media item in your Media Bin&mdash;simplifying setup without needing an open TouchDesigner window or external texture-sharing routing.</p>
+<p>If you are using a free Non-Commercial TouchDesigner license or streaming visuals from a second computer over a network, traditional <strong>Syphon/Spout</strong> and <strong>NDI</strong> workflows remain fully supported (see <a href="#alternative-methods">Alternative Methods: Syphon/Spout &amp; NDI</a> below).</p>
+<div class="alert-banner-warning">
+<p><strong>Paid TouchDesigner License Required:</strong> MadMapper checks your TouchDesigner license before loading a <code>.tox</code> file. A valid, paid TouchDesigner license (<strong>Educational</strong>, <strong>Commercial</strong>, or <strong>Pro</strong>) is required to run TouchEngine inside MadMapper. A free <strong>Non-Commercial</strong> license will <strong>not</strong> work with the TouchDesigner module.</p>
+</div>
+<h3>Choosing Your Integration Method</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>MadMapper Version</th>
+<th>TD License Required</th>
+<th>Parameter Control</th>
+<th>Best For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TouchDesigner Module (<code>.tox</code>)</strong></td>
+<td>6.2+</td>
+<td>Paid (Educational, Commercial, or Pro)</td>
+<td>Yes &mdash; auto-exposed under <strong>Properties</strong> &amp; OSC</td>
+<td>Self-contained generative visuals, direct control inside MadMapper, single-machine shows</td>
+</tr>
+<tr>
+<td><strong>Syphon / Spout</strong></td>
+<td>All v6 versions</td>
+<td>Any (Non-Commercial capped at 1280&times;720)</td>
+<td>Via OSC separately</td>
+<td>Live editing in TouchDesigner or free Non-Commercial licenses on the same machine</td>
+</tr>
+<tr>
+<td><strong>NDI</strong></td>
+<td>All v6 versions</td>
+<td>Any (Non-Commercial capped at 1280&times;720)</td>
+<td>Via OSC separately</td>
+<td>Sending live video between separate computers over a local network</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>Requirements &amp; Preparing Your <code>.tox</code> File</h3>
+<p>Before loading a component into MadMapper, make sure your system and TouchDesigner file are ready:</p>
+<ul>
+<li><strong>MadMapper 6.2 or newer</strong> installed on macOS or Windows.</li>
+<li><strong>TouchDesigner</strong> installed on the same computer with a valid paid license (<strong>Educational</strong>, <strong>Commercial</strong>, or <strong>Pro</strong>) active on that system so TouchEngine can initialize.</li>
+<li><strong>Self-contained Component (<code>.tox</code>):</strong> In TouchDesigner, organize your patch inside a Component (COMP) such as a <strong>Base COMP</strong> or <strong>Container COMP</strong>.</li>
+<li><strong>Add Out TOP Operator(s):</strong> Connect the final image operator(s) inside your component to one or more <strong>Out TOP</strong> operators. Each <strong>Out TOP</strong> is automatically published to MadMapper&rsquo;s Media Bin as a selectable TouchDesigner media source.</li>
+<li><strong>Expose Custom Parameters:</strong> Create <strong>Custom Parameters</strong> on the component&rsquo;s parent COMP for any controls you want to tweak live (sliders, numeric values, toggles, or pulse buttons such as <code>Reset</code>). MadMapper reads these custom parameters and displays them automatically in the module inspector.</li>
+<li><strong>Expose Audio Controls (if applicable):</strong> Some <code>.tox</code> files can run audio directly in TouchEngine. If your component outputs audio, expose parameters such as volume or mute as Custom Parameters so you do not end up with background audio playing that you cannot control.</li>
+<li><strong>Save as a <code>.tox</code> File:</strong> Right-click the COMP in TouchDesigner and choose <strong>Save Component .tox&hellip;</strong>. Store any external files referenced by the component alongside the <code>.tox</code> or inside your MadMapper project folder so relative paths stay valid.</li>
+</ul>
+<div class="alert-banner-tips">
+<p><strong>Tip:</strong> Test your component inside TouchDesigner before exporting&mdash;make sure all <strong>Out TOP</strong> outputs render cleanly and every custom parameter is properly wired to the internal operators.</p>
+</div>
+<h3>Loading the TouchDesigner Module in MadMapper 6.2+</h3>
+<p><img class="retina" src="TouchDesigner Module 2.png" width="300" height="300" data-media-id="LsKClTLzRw"></p>
+<ol>
+<li>Open the <strong>Modules</strong> tab at the top left of the MadMapper interface (or press <code>Cmd + 6</code> on macOS / <code>Ctrl + 6</code> on Windows). See <a class="int-link" href="8.-modules" data-page-suid="Zu9lM5wmy5" data-product-slug="madmapper" data-product-version="6">8. Modules</a> for an overview of working with modules.</li>
+<li>Click the <strong>+</strong> button in the top right of the <strong>Module Instances</strong> panel and choose <strong>TouchDesigner</strong> from the list.</li>
+<li>Confirm the new <strong>TouchDesigner</strong> module instance is active (the blue checkbox next to its name is enabled).</li>
+<li>In the module inspector, expand the <strong>TOX</strong> section and click the load/browse icon next to <strong>Filepath</strong>.</li>
+<li>Select your saved <code>.tox</code> file. MadMapper checks your TouchDesigner license and launches <strong>TouchEngine</strong> to load the component.</li>
+<li>Check the <strong>Status</strong> box directly beneath <strong>Reload</strong>. Once initialization succeeds, it displays: <code>Touch Engine is running the TOX file</code>.</li>
+</ol>
+<figure class="image" contenteditable="false"><img class="retina" src="TouchDesigner ProjectileObjects Module .tox.png" width="310" height="669" data-media-id="z8CmNk1Lmj">
+<figcaption contenteditable="true">TouchDesigner module instance showing the TOX section (Filepath, Reload, Status) and dynamically populated Properties for ProjectileObjects.tox.</figcaption>
+</figure>
+<p>&nbsp;</p>
+<h4>Module Inspector Controls</h4>
+<ul>
+<li><strong>Filepath:</strong> Displays the path to the currently loaded <code>.tox</code> file. Use the browse icon on the right to select a different component.</li>
+<li><strong>Reload:</strong> Re-loads the <code>.tox</code> file from disk into TouchEngine. Use this whenever you modify, re-save, or update the component in TouchDesigner without having to delete and recreate the module instance.</li>
+<li><strong>Status:</strong> Reports the current TouchEngine state (for example, <code>Touch Engine is running the TOX file</code>) as well as any license or loading errors.</li>
+<li><strong>Properties:</strong> Dynamically lists the custom parameters exposed by your loaded component (such as sliders, numeric inputs, and pulse buttons like <code>Reset</code>).</li>
+</ul>
+<div class="alert-banner-notes">
+<p><strong>Multiple Components:</strong> You can add multiple <strong>TouchDesigner</strong> module instances to load separate <code>.tox</code> files in the same project, and toggle each instance on or off independently with the blue checkbox in the <strong>Module Instances</strong> list.</p>
+</div>
+<h4 id="memory-and-pausing">Memory Usage &amp; Pausing Instances</h4>
+<p><img class="retina" src="TouchEngine Memory.png" width="781" height="223" data-media-id="bxA41NWeEO"></p>
+<ul>
+<li><strong>TouchEngine</strong> can use a lot of memory quickly, so keep track of your system memory usage when loading multiple instances of the TouchDesigner module.</li>
+<li>Disabling a <strong>TouchDesigner</strong> module will &ldquo;pause&rdquo; the module instance, which can lower CPU usage, but the memory allocation will remain active until the module is removed completely.</li>
+</ul>
+<h3>Using Your TouchDesigner Out TOPs as Media</h3>
+<p>Once the <strong>Status</strong> field confirms that TouchEngine is running your <code>.tox</code> file, any <strong>Out TOP</strong> operators inside the component automatically become available as native <strong>TouchDesigner</strong> media sources inside the <a class="int-link" href="media-bin" data-page-suid="5QNKvdWAvv" data-product-slug="madmapper" data-product-version="6">Media Bin</a>.</p>
+<p><img class="retina" src="TouchDesigner Active in Media Tab.png" width="314" height="219" data-media-id="WCGOGFIPUm"></p>
+<ol>
+<li>Switch to the <strong>Media</strong> tab at the top left of the interface (or press <code>Cmd + 1</code> on macOS / <code>Ctrl + 1</code> on Windows).</li>
+<li>Locate your component&rsquo;s <strong>Out TOP</strong> texture(s) under the <strong>TouchDesigner</strong> category in the Media Bin.</li>
+<li>Drag and drop the media onto any surface (Quad, Triangle, Circle, Mesh, DMX Fixture, etc.) or assign it in a <strong>Show Sequencer</strong> cue just like any other media source.</li>
+</ol>
+<div class="alert-banner-tips">
+<p><strong>Multiple Outputs:</strong> If your <code>.tox</code> component contains more than one <strong>Out TOP</strong>, each output is exposed as its own media source so you can drive multiple surfaces or fixtures from a single TouchDesigner module instance.</p>
+</div>
+<h3>Controlling Properties, Controls &amp; OSC Mapping</h3>
+<p>Every exposed custom parameter in the module&rsquo;s <strong>Properties</strong> section integrates directly with MadMapper&rsquo;s control and automation system:</p>
+<ul>
+<li><strong>Direct Control:</strong> Adjust sliders, numeric fields, and pulse buttons (such as <code>Reset</code>) directly inside the <strong>Properties</strong> section of the module inspector.</li>
+<li><strong>Control Mapping (MIDI, OSC, DMX, Audio, Keyboard):</strong> Right-click any parameter under <strong>Properties</strong> and choose <strong>Add Control</strong>, or use <strong>Learn</strong> mode from the Control List (<code>Cmd + L</code> / <code>Ctrl + L</code>) to bind it to external hardware, audio reactivity, or module oscillators.</li>
+<li><strong>Show Sequencer &amp; Cues:</strong> Store property values in Scenes and Cues or animate them on tracks inside the Show Sequencer.</li>
+<li><strong>OSC Addresses <em>(New in 6.2.0)</em>:</strong>
+<ul>
+<li>Component properties are exposed under <code>/modules/[module]/Properties/...</code> (for example, adjusting a parameter exposed by your loaded <code>.tox</code>).</li>
+<li>Select the next TouchDesigner media item using <code>/media/per_type_selection/next_touchdesigner</code>.</li>
+</ul>
+</li>
+</ul>
+<div class="alert-banner-notes">
+<p><strong>Setup Parameters &amp; OSC:</strong> Starting in MadMapper 6.2.0, module parameters marked as setup settings (such as the <code>.tox</code> <strong>Filepath</strong>) do <strong>not</strong> expose OSC controls and must be configured directly inside the module panel. For the full reference, see the <a class="int-link" href="osc-commands-and-channels-list" data-page-suid="qmigp9hU0x" data-product-slug="madmapper" data-product-version="6">OSC Commands &amp; Channels List</a>.</p>
+</div>
+<h3>Troubleshooting</h3>
+<ul>
+<li><strong><code>.tox</code> file fails to load or reports a license error:</strong> Make sure a paid TouchDesigner license (<strong>Educational</strong>, <strong>Commercial</strong>, or <strong>Pro</strong>) is installed and activated on the same machine running MadMapper. Free <strong>Non-Commercial</strong> licenses cannot run TouchEngine inside third-party host applications.</li>
+<li><strong>No TouchDesigner media appears in the Media Bin:</strong> Verify that your <strong>TouchDesigner</strong> module instance is enabled (blue checkbox checked), that <strong>Status</strong> reads <code>Touch Engine is running the TOX file</code>, and that the exported COMP contains at least one <strong>Out TOP</strong> operator.</li>
+<li><strong>Changes saved in TouchDesigner do not update in MadMapper:</strong> After re-saving your component (<strong>Save Component .tox&hellip;</strong>) in TouchDesigner, click the <strong>Reload</strong> button in the module&rsquo;s <strong>TOX</strong> section.</li>
+<li><strong>Expected parameters are missing from Properties:</strong> Confirm the parameters are defined as <strong>Custom Parameters</strong> on the root COMP you exported as a <code>.tox</code>, rather than only inside nested child operators, then re-save and click <strong>Reload</strong>.</li>
+<li><strong>High memory usage with multiple instances:</strong> Each instance spawns its own <strong>TouchEngine</strong> process and keeps its memory allocated even when paused. Remove unused module instances completely to free memory (see <a href="#memory-and-pausing">Memory Usage &amp; Pausing Instances</a>).</li>
+</ul>
+<div class="alert-banner-warning">
+<p><strong>Project Compatibility:</strong> Projects saved in <strong>MadMapper 6.2</strong> cannot be opened in MadMapper 6.1 or older. Keep a backup copy of older projects before upgrading them.</p>
+</div>
+<h3 id="alternative-methods">Alternative Methods: Syphon/Spout &amp; NDI</h3>
+<p>If you do not have a paid TouchDesigner license for TouchEngine, need to keep TouchDesigner open for live patching during a show, or are rendering visuals on a separate computer, you can continue using standard video-sharing protocols:</p>
+<ul>
+<li><strong>Syphon (macOS) / Spout (Windows):</strong> Add a <strong>Syphon Spout Out TOP</strong> inside TouchDesigner on the same machine. MadMapper automatically detects the feed in the Media Bin under <strong>Syphon</strong> / <strong>Spout</strong>.</li>
+<li><strong>NDI (Local Network):</strong> Add an <strong>NDI Out TOP</strong> in TouchDesigner to stream video across your network. Active streams appear under <strong>Live Inputs</strong> in MadMapper&rsquo;s Media Bin. For network topology tips, see <a class="int-link" href="performance-optimization" data-page-suid="2TAm9uScmI" data-product-slug="madmapper" data-product-version="6">Performance Optimization</a>.</li>
+</ul>
+<div class="alert-banner-notes">
+<p><strong>Note on Resolution:</strong> Free Non-Commercial TouchDesigner licenses are capped at a maximum resolution of <strong>1280&times;720</strong> when outputting via Syphon/Spout or NDI. While MadMapper can scale the incoming feed to fit your outputs, a paid TouchDesigner license is required for higher native resolutions.</p>
+</div>
+<p>For step-by-step screenshots configuring <strong>Syphon Spout Out TOP</strong> and <strong>NDI Out TOP</strong>, see <a class="int-link" href="11.-live-performance-and-control" data-page-suid="ucH56kc8cM" data-product-slug="madmapper" data-product-version="6">11. Live Performance &amp; Control</a>.</p>

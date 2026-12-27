@@ -1,0 +1,83 @@
+<h1>Notch Block Integration</h1>
+<p>Starting in <strong>MadMapper 6.2</strong>, you can load compiled <strong>Notch Blocks</strong> (<code>.dfxdll</code> files) natively inside MadMapper on <strong>Windows</strong>. Unlike the TouchDesigner and MediaPipe integrations&mdash;which run inside the Modules panel&mdash;a Notch Block loads directly into your <a class="int-link" href="media-bin" data-page-suid="5QNKvdWAvv" data-product-slug="madmapper" data-product-version="6">Media Bin</a> as a real-time media item, and its exposed parameters appear automatically inside the <strong>Media Inspector</strong> for live control, mapping, and Show Sequencer automation.</p>
+<div class="alert-banner-warning">
+<p><strong>Windows Only &amp; License Required:</strong> Notch Block (<code>.dfxdll</code>) media is supported on <strong>Windows only</strong>&mdash;it is not available on macOS. Running Notch Blocks inside MadMapper requires a valid <strong>Notch license</strong> (such as a Notch Playback license) active on the system alongside your MadMapper license.</p>
+</div>
+<h3>Notch Blocks vs. NotchLC Codec</h3>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Type</th>
+<th>MadMapper 6.2+ Support</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Notch Block (<code>.dfxdll</code>)</strong></td>
+<td>Self-contained real-time interactive VFX media</td>
+<td><strong>Supported (Windows only)</strong> &mdash; requires a valid Notch license</td>
+</tr>
+<tr>
+<td><strong>NotchLC</strong></td>
+<td>Video codec</td>
+<td><strong>Not currently supported</strong> &mdash; see <a class="int-link" href="media-formats-and-video-codecs" data-page-suid="tMnKdgps9e" data-product-slug="madmapper" data-product-version="6">Media Formats &amp; Video Codecs</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>Requirements &amp; Preparing Your <code>.dfxdll</code> File</h3>
+<p>Before importing a Notch Block into MadMapper, verify the following:</p>
+<ul>
+<li><strong>MadMapper 6.2 or newer</strong> running on <strong>Windows</strong>.</li>
+<li><strong>Valid Notch License:</strong> A Notch Playback license (or equivalent license authorized for block playback) installed and active on the same Windows computer running MadMapper so the block renders properly without licensing errors or watermarks.</li>
+<li><strong>Compile the Block in Notch Builder:</strong>
+<ul>
+<li>Build your real-time scene inside <strong>Notch Builder</strong>.</li>
+<li>Mark any controls you want to adjust live in MadMapper (sliders, numeric values, colors, toggles, etc.) as <strong>Exposed Properties</strong>.</li>
+<li>Export a self-contained media server block via <strong>Project &gt; Compile Block for Media Server</strong> to produce a <code>.dfxdll</code> file.</li>
+</ul>
+</li>
+</ul>
+<div class="alert-banner-tips">
+<p><strong>Tip:</strong> Keep your compiled <code>.dfxdll</code> files organized inside your MadMapper project folder (or a dedicated media directory) so project transfers and archive exports stay clean and portable.</p>
+</div>
+<h3>Loading a Notch Block in MadMapper 6.2+</h3>
+<ol>
+<li>Open the <strong>Media</strong> tab at the top left of the interface (or press <code>Ctrl + 1</code> on Windows). See <a class="int-link" href="media-bin" data-page-suid="5QNKvdWAvv" data-product-slug="madmapper" data-product-version="6">Media Bin</a> for details on organizing media.</li>
+<li>Import your compiled <code>.dfxdll</code> file using either of these methods:
+<ul>
+<li><strong>Drag and drop</strong> the <code>.dfxdll</code> file directly into the <strong>Media Bin</strong>.</li>
+<li>Go to <strong>File &gt; Import Media&hellip;</strong> (or click the <strong>+</strong> button in the Media Bin) and select your <code>.dfxdll</code> file.</li>
+</ul>
+</li>
+<li>Click the imported Notch Block in the Media Bin to view its live preview and inspect all automatically generated parameters in the <strong>Media Inspector</strong>.</li>
+<li>Drag and drop the Notch Block onto any surface (Quad, Triangle, Circle, Mesh, DMX Fixture, etc.) or assign it to a <strong>Show Sequencer</strong> cue just like any other media source.</li>
+</ol>
+<div class="alert-banner-notes">
+<p><strong>Preview Tip:</strong> If you are working with heavy GPU scenes, you can toggle the <strong>Preview</strong> switch off in the Media Inspector header to save processing power while the block renders on your outputs.</p>
+</div>
+<h3>Controlling Exposed Parameters, Controls &amp; OSC</h3>
+<p>Every parameter marked as an <strong>Exposed Property</strong> when the Notch Block was compiled is automatically populated inside the <strong>Media Inspector</strong>:</p>
+<ul>
+<li><strong>Direct Adjustment:</strong> Tweak sliders, toggles, colors, and numeric values directly in the Media Inspector while the block plays live on your mapped surfaces.</li>
+<li><strong>Control Mapping (MIDI, OSC, DMX, Audio, Keyboard):</strong> Right-click any exposed parameter and choose <strong>Add Control</strong>, or open the <strong>Control List</strong> (<code>Ctrl + L</code>) and enable <strong>Learn</strong> mode to bind parameters to external hardware, DMX lighting consoles, audio reactivity, or MadMapper modules.</li>
+<li><strong>Show Sequencer &amp; Cues:</strong> Store Notch Block parameter states inside Scenes and Cues, or animate them over time on tracks in the Show Sequencer.</li>
+<li><strong>OSC Media Selection <em>(New in 6.2.0)</em>:</strong> Cycle through loaded Notch Block media items using the following OSC command (Windows only):
+<ul>
+<li><code>/media/per_type_selection/next_notch</code></li>
+</ul>
+</li>
+</ul>
+<p>For the full list of OSC addresses, see the <a class="int-link" href="osc-commands-and-channels-list" data-page-suid="qmigp9hU0x" data-product-slug="madmapper" data-product-version="6">OSC Commands &amp; Channels List</a>.</p>
+<h3>Troubleshooting &amp; Tips</h3>
+<ul>
+<li><strong>Block does not appear or fails to load on macOS:</strong> Notch Block (<code>.dfxdll</code>) playback is supported on <strong>Windows only</strong>. To incorporate Notch visuals in a macOS MadMapper setup, run Notch on a Windows machine and send the live video stream over your local network using <strong>NDI</strong> (see <a class="int-link" href="performance-optimization" data-page-suid="2TAm9uScmI" data-product-slug="madmapper" data-product-version="6">Performance Optimization</a> and <a class="int-link" href="11.-live-performance-and-control" data-page-suid="ucH56kc8cM" data-product-slug="madmapper" data-product-version="6">11. Live Performance &amp; Control</a>).</li>
+<li><strong>Licensing errors or watermarked output:</strong> Verify that your <strong>Notch Playback</strong> license (hardware dongle or software license) is properly connected, recognized, and active on the Windows machine running MadMapper.</li>
+<li><strong>Expected parameters are missing in the Media Inspector:</strong> Open the source project in Notch Builder, confirm the desired properties are marked as <strong>Exposed Properties</strong>, re-compile the <code>.dfxdll</code> file, and re-import it into MadMapper.</li>
+<li><strong>Performance drops with complex blocks:</strong> Lower unnecessary GPU load by disabling live Media Inspector previews when not editing, and balance output resolution with your graphics card&rsquo;s capabilities.</li>
+</ul>
+<div class="alert-banner-warning">
+<p><strong>Project Compatibility:</strong> Projects saved in <strong>MadMapper 6.2</strong> cannot be opened in MadMapper 6.1 or older. Keep a backup copy of older projects before upgrading them.</p>
+</div>

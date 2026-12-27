@@ -1,0 +1,97 @@
+<h1>MediaPipe Integration</h1>
+<p>Starting in <strong>MadMapper 6.2</strong>, the built-in <strong>MediaPipe</strong> module brings real-time machine-learning tracking directly inside MadMapper&mdash;allowing you to track <strong>hands</strong>, <strong>body poses</strong>, and <strong>faces</strong> from a live camera or video media source without needing external bridge applications.</p>
+<p>Tracked coordinates, gestures, expressions, and orientation values are exposed directly as mappable control sources so you can drive surface opacity, position, scale, shaders, DMX fixtures, and Show Sequencer cues in interactive installations and live performances.</p>
+<div class="alert-banner-notes">
+<p><strong>No External Software Required:</strong> MediaPipe runs natively inside MadMapper 6.2+ via the <strong>MediaPipe</strong> module. You do not need to install or route tracking data through TouchDesigner, Python scripts, or separate OSC bridges.</p>
+</div>
+<h3>What You Can Track</h3>
+<p>Each <strong>MediaPipe</strong> module instance analyzes a camera feed or video source and outputs continuous values and gesture levels tailored to its tracking type:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Tracking Type</th>
+<th>Example Outputs</th>
+<th>Typical Interactive Uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hands</strong></td>
+<td>Hand and finger positions, <strong>pinch</strong> and <strong>grab</strong> levels</td>
+<td>Moving visuals with hand motion, scaling graphics, triggering cues or fading layers on pinch/grab gestures</td>
+</tr>
+<tr>
+<td><strong>Body / Pose</strong></td>
+<td>Body pose and skeleton joint positions</td>
+<td>Full-body interactive walls, silhouette-driven projection effects, zone-based stage lighting triggers</td>
+</tr>
+<tr>
+<td><strong>Face</strong></td>
+<td><strong>Face expressions</strong> (such as smiling) and <strong>head orientation</strong></td>
+<td>Modulating surface opacity, driving generative shader parameters, aligning overlay visuals with head movement</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>Requirements &amp; Input Setup</h3>
+<p>Before adding a MediaPipe module, confirm the following:</p>
+<ul>
+<li><strong>MadMapper 6.2 or newer</strong> installed on macOS or Windows.</li>
+<li><strong>Camera or Video Source:</strong> A connected webcam, capture device, or video media item available in the <a class="int-link" href="media-bin" data-page-suid="5QNKvdWAvv" data-product-slug="madmapper" data-product-version="6">Media Bin</a>.</li>
+<li><strong>Operating System Camera Permissions:</strong> Allow MadMapper access to your camera in your system privacy settings (<em>System Settings &gt; Privacy &amp; Security &gt; Camera</em> on macOS, or <em>Settings &gt; Privacy &amp; security &gt; Camera</em> on Windows).</li>
+<li><strong>Clear Lighting &amp; Framing:</strong> Even lighting and clear contrast between the performer and background significantly improve landmark stability and reduce dropped detections.</li>
+</ul>
+<h3>Adding &amp; Configuring the MediaPipe Module</h3>
+<p><img class="retina" src="MediaPipe Module.png" width="368" height="302" data-media-id="BNGHF4VObF"></p>
+<ol>
+<li>Open the <strong>Modules</strong> tab at the top left of the interface (or press <code>Cmd + 6</code> on macOS / <code>Ctrl + 6</code> on Windows). See <a class="int-link" href="8.-modules" data-page-suid="Zu9lM5wmy5" data-product-slug="madmapper" data-product-version="6">8. Modules</a> for general module management.</li>
+<li>Click the <strong>+</strong> button in the <strong>Module Instances</strong> header and choose <strong>MediaPipe</strong> from the list.</li>
+<li>Confirm the <strong>MediaPipe</strong> instance is active (the blue checkbox next to its name is enabled).</li>
+<li>Select the camera or media source you want the module to analyze.</li>
+<li>Choose the tracking mode you need (<strong>Hands</strong>, <strong>Body / Pose</strong>, or <strong>Face</strong>).</li>
+<li>Click <strong>Setup</strong> to launch the <strong>MediaPipe Setup</strong> window.</li>
+</ol>
+<p><img class="retina" src="MediaPipe Face Setup.png" width="800" height="497" data-media-id="l64H35gnUR"></p>
+<p>From here, you can modify the values that will become available in MadMapper.</p>
+<div class="alert-banner-tips">
+<p><strong>Multiple Instances:</strong> You can run multiple <strong>MediaPipe</strong> module instances simultaneously in the same project&mdash;for example, one instance tracking <strong>hands</strong> from a close-up camera and another tracking <strong>body poses</strong> from a wide-angle camera or a separate video source.</p>
+</div>
+<h3>Mapping Tracking Data to Parameters &amp; Controls</h3>
+<p>Once your MediaPipe module is receiving frames and detecting subjects, you can bind its output values to any mappable parameter in MadMapper:</p>
+<p><img class="retina" src="MediaPipe Controls.png" width="575" height="185" data-media-id="vA1Ra5wj1y"></p>
+<ol>
+<li>Right-click the parameter you want to control (for example, a surface&rsquo;s <strong>Opacity</strong>, <strong>Position</strong>, <strong>Scale</strong>, or a shader slider) and choose <strong>Add Control &gt; MadMapper</strong>, then select your <strong>MediaPipe</strong> module instance and output value.</li>
+<li>Alternatively, open the <strong>Control List</strong> (<code>Cmd + L</code> on macOS / <code>Ctrl + L</code> on Windows) via <strong>Tools &gt; Control List</strong> to inspect, fine-tune, and manage all active mappings.</li>
+<li>Use the <strong>Source Range</strong> and <strong>Target Range</strong> controls to invert values, set dead zones, or map a narrow gesture range (such as a pinch level or head tilt) to the exact visual range you want.</li>
+</ol>
+<p><img class="retina" src="MediaPipe Controls List.png" width="800" height="298" data-media-id="LtAmH3emBN"></p>
+<p>Under <strong>Control List &gt; Settings &gt; Channel</strong>, you can modify which MediaPipe features you want to use.</p>
+<p><img class="retina" src="Media Pipe Features.png" width="639" height="336" data-media-id="nyeKIj844A"></p>
+<h4>Smoothing &amp; Combining Signals</h4>
+<ul>
+<li><strong>Built-in Easing (<code>DefaultEasing</code>):</strong> Smoothly interpolates output values when detection is lost or re-acquired, keeping visuals natural instead of snapping instantly to zero.</li>
+<li><strong>Controls Combiner &amp; Macro Modules:</strong> Combine multiple MediaPipe tracking outputs&mdash;or blend gesture data with audio reactivity and oscillators&mdash;using the <strong>Controls Combiner</strong> or <strong>Macro</strong> modules in the <a class="int-link" href="8.-modules" data-page-suid="Zu9lM5wmy5" data-product-slug="madmapper" data-product-version="6">Modules</a> tab.</li>
+</ul>
+<h4>OSC Integration <em>(New in 6.2.0)</em></h4>
+<p>MediaPipe module values are exposed under the <code>/modules/[module]/...</code> OSC namespace starting in MadMapper 6.2.0, making it easy to monitor or forward tracking states with external tools.</p>
+<div class="alert-banner-notes">
+<p><strong>Setup Parameters &amp; OSC:</strong> Starting in MadMapper 6.2.0, module parameters marked as setup settings no longer expose OSC controls and must be configured directly in the module panel. See the <a class="int-link" href="osc-commands-and-channels-list" data-page-suid="qmigp9hU0x" data-product-slug="madmapper" data-product-version="6">OSC Commands &amp; Channels List</a> for details.</p>
+</div>
+<h3>Example Interactive Workflows</h3>
+<p><img class="retina" src="Media Pipe Hands Setup.png" width="800" height="497" data-media-id="ck5ri4ncFc"></p>
+<ul>
+<li><strong>Pinch-to-Trigger or Scale:</strong> Map a hand&rsquo;s <strong>pinch</strong> or <strong>grab</strong> level to a surface&rsquo;s opacity or scale, or use range thresholds in the Control List to trigger a Show Sequencer cue when a user closes their hand.</li>
+<li><strong>Face-Reactive Projection:</strong> Link a tracked <strong>face expression</strong> (such as smiling) or <strong>head orientation</strong> to blend between two visuals, tint a DMX fixture, or shift a generative shader parameter.</li>
+<li><strong>Full-Body Installation:</strong> Track body pose coordinates from a camera facing a stage or gallery wall to drive reactive particle shaders, laser paths, or mapped lighting positions in real time.</li>
+</ul>
+<h3>Troubleshooting &amp; Performance Tips</h3>
+<ul>
+<li><strong>No camera feed or tracking remains inactive:</strong> Verify that MadMapper has camera permission in your OS privacy settings, that no other application is exclusively holding the webcam, and that the module instance&rsquo;s blue checkbox is enabled.</li>
+<li><strong>Jittery or flickering values:</strong> Increase lighting on the tracked subject, minimize background clutter, and increase the module&rsquo;s easing (<code>DefaultEasing</code>) to stabilize output values.</li>
+<li><strong>High CPU usage:</strong> Disable any unused MediaPipe module instances using their blue checkbox in the <strong>Module Instances</strong> list, and avoid running more tracking instances than your show requires.</li>
+<li><strong>Missing tracking models or errors after updating:</strong> Ensure you are running the latest official <strong>MadMapper 6.2+</strong> release, as early beta builds had known path issues with bundled tracking model files and camera frame retrieval.</li>
+</ul>
+<div class="alert-banner-warning">
+<p><strong>Project Compatibility:</strong> Projects saved in <strong>MadMapper 6.2</strong> cannot be opened in MadMapper 6.1 or older. Keep a backup copy of older projects before upgrading them.</p>
+</div>

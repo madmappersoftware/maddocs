@@ -3,11 +3,13 @@
 <p><strong>Projects saved with MadMapper 6.2 <span style="text-decoration: underline;">cannot</span> be opened with MadMapper 6.1 or older.<br></strong>Keep a copy of your project before opening it in 6.2 if you might need to go back. Projects from 6.0, 6.1 and MadMapper 5 are converted automatically when opened.</p>
 </div>
 <h4>Tasks and the GO button</h4>
+<p><img class="retina" src="The Go Button.png" width="377" height="29" data-media-id="WHK0SyiLtM"></p>
 <ul>
 <li>A&nbsp;<strong>Task</strong> is a column of a Grid: the Scenes and Cues it contains start together. Tasks have names, durations and next-task rules (follow, jump, random), and the big <strong>GO</strong> button starts the next one, so an operator can advance a show that does not follow a fixed timeline (theatre, events, installations reacting to the audience).</li>
 <li>Tasks can also be started from Controls and OSC:&nbsp;<code style="color: #b3b3b3;">/show/&lt;Bank&gt;/tasks/go</code><span style="color: #b3b3b3;">, </span><code style="color: #b3b3b3;">start_next</code><span style="color: #b3b3b3;">, </span><code style="color: #b3b3b3;">start_previous</code><span style="color: #b3b3b3;">, </span><code style="color: #b3b3b3;">start_by_number</code><span style="color: #b3b3b3;">, </span><code style="color: #b3b3b3;">by_number/&lt;N&gt;/start</code><span style="color: #b3b3b3;">, </span><code style="color: #b3b3b3;">by_name/&lt;Task&gt;/start</code><span style="color: #b3b3b3;"> and </span><code style="color: #b3b3b3;">by_name/&lt;Task&gt;/alternate_next/&lt;Target Task&gt;</code><span style="color: #b3b3b3;">.</span></li>
 </ul>
 <h4>Show Sequencer (formerly Timelines)</h4>
+<p><img class="retina" src="Show Sequencer Example.png" width="800" height="288" data-media-id="qSt0PbCiB5"></p>
 <p>The Timelines editor is now called the <strong>Show Sequencer</strong>. It keeps all the concepts introduced in 6.0 (Conductor, Grid, Scenes, Cues, Timelines) and adds:</p>
 <ul>
 <li><strong>Separate banks for Conductors and Grids.</strong> Conductors and Grids now live in different banks, and a Conductor can reference Scenes and Cues from any Grid bank.</li>
@@ -21,20 +23,22 @@
 </ul>
 <h4>New Media Types and Integrations</h4>
 <ul>
-<li id="notch-blocks"><strong>Notch blocks </strong>(<span class="badge badge-os">Windows only) </span><strong><span class="badge badge-os">: </span></strong>Load a Notch block (<strong>.dfxdll</strong> file) as a media, and control its exposed parameters from the media inspector. Windows only.</li>
-<li><strong>TouchDesigner</strong> :&nbsp;<span style="color: #b3b3b3;">Load a TouchDesigner component (</span><strong style="color: #b3b3b3;">.tox</strong><span style="color: #b3b3b3;"> file) as a module: its parameters appear in the module inspector and its Out TOPs appear as media. The TouchDesigner license is checked before a .tox file is loaded.</span></li>
+<li id="notch-blocks"><strong><a class="int-link" href="notch-block-integration" data-page-suid="XYhpcyx9qd" data-product-slug="madmapper" data-product-version="6">Notch blocks</a> </strong>(<span class="badge badge-os">Windows only) </span><strong><span class="badge badge-os">: </span></strong>Load a Notch block (<strong>.dfxdll</strong> file) as a media, and control its exposed parameters from the media inspector. Windows only.</li>
+<li><a class="int-link" href="touchdesigner-integration" data-page-suid="VZ5uu1IIsA" data-product-slug="madmapper" data-product-version="6"><strong>TouchDesigner</strong></a> :&nbsp;<span style="color: #b3b3b3;">Load a TouchDesigner component (</span><strong style="color: #b3b3b3;">.tox</strong><span style="color: #b3b3b3;"> file) as a module: its parameters appear in the module inspector and its Out TOPs appear as media. The TouchDesigner license is checked before a .tox file is loaded.</span></li>
 <li><strong style="color: #b3b3b3;">WebPage :&nbsp;</strong><span style="color: #b3b3b3;">Use any web page as an interactive media: set its URL and size, and interact with it from MadMapper.</span></li>
 <li><strong style="color: #b3b3b3;">Window Grabber media :&nbsp;</strong><span style="color: #b3b3b3;">Capture the window of another application and use it as a media, for example a presentation, a browser or a dashboard.</span></li>
 <li><strong style="color: #b3b3b3;">Subtitles : </strong>When a movie contains text subtitle tracks, MadMapper can display a track over the video, or create a separate media that renders only the subtitle text (for a separate surface, an LED screen or a laser). <code style="color: #b3b3b3;">.srt</code><span style="color: #b3b3b3;"> subtitle files can also be imported and played as media.</span></li>
-<li><strong style="color: #b3b3b3;">MediaPipe module : </strong>The <strong style="color: #b3b3b3;">MediaPipe</strong><span style="color: #b3b3b3;"> module tracks hands, body or face in a camera image and outputs gesture values (positions, pinch and grab levels, poses, face expressions, head orientation) for interactive installations.</span></li>
+<li><strong style="color: #b3b3b3;"><a class="int-link" href="mediapipe-integration" data-page-suid="KCyt05tlvW" data-product-slug="madmapper" data-product-version="6">MediaPipe module</a> : </strong>The <strong style="color: #b3b3b3;">MediaPipe</strong><span style="color: #b3b3b3;"> module tracks hands, body or face in a camera image and outputs gesture values (positions, pinch and grab levels, poses, face expressions, head orientation) for interactive installations.</span></li>
 </ul>
 <h4>Audio</h4>
+<p><img src="Audio FX 2.webp" width="800" height="209" data-media-id="YNW3lIdTsZ"></p>
 <ul>
 <li id="audio-plugins">Audio plugins : Insert audio effect plugins on the master audio output and on Show Sequencer audio tracks: VST3 on macOS and Windows, Audio Unit on macOS.</li>
 <li>Audio output level meters : The Master tab and Show Sequencer audio tracks show an&nbsp;<strong style="color: #b3b3b3;">Audio Output Levels</strong><span style="color: #b3b3b3;"> meter of their output, after the audio filters, with a clip indicator.</span></li>
 <li>Multichannel audio routing : Movies with 5.1 or 7.1 audio are now down-mixed more accurately when the output is mono or stereo.</li>
 </ul>
 <h4 id="dmx-led-and-lighting">DMX, LED and lighting</h4>
+<p><img src="CIExy Additional.webp" width="800" height="170" data-media-id="kwjtSUPJgB"></p>
 <ul>
 <li id="hsi-and-cie-xy-color-control">HSI and CIE xy color control : Fixture definitions can describe fixtures controlled in HSI (hue, saturation, intensity) or in CIE xy chromaticity coordinates, in addition to RGB-type color modes.</li>
 <li>Art-Net FPS mode : A new&nbsp;<strong style="color: #b3b3b3;">FPS Mode</strong><span style="color: #b3b3b3;"> option chooses between a fixed and a variable frame rate for Art-Net and sACN output. Fixed FPS is recommended for compatibility with most hardware.</span></li>

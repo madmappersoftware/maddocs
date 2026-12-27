@@ -1,0 +1,293 @@
+<h1>Show Sequencer &amp; Task List</h1>
+<p>In <strong>MadMapper 6.2</strong>, the <strong>Timelines</strong> editor is renamed the <strong>Show Sequencer</strong>. It keeps all the core concepts introduced in MadMapper 6.0&mdash;the <strong>Conductor</strong>, <strong>Grid</strong>, <strong>Scenes</strong>, <strong>Cues</strong>, and <strong>Timelines</strong>&mdash;and adds <strong>Tasks</strong> with a <strong>GO</strong> button for live show sequencing, separate Conductor and Grid banks, new track types, audio processing tools, and workflow updates.</p>
+<p><img class="retina" src="Show Sequencer.png" width="586" height="344" data-media-id="MkVQh9WR4a"></p>
+<p>For foundational timeline concepts, zoom shortcuts, and ruler settings, see <a class="int-link" href="timelines-overview-and-the-conductor" data-page-suid="A0DzizI01t" data-product-slug="madmapper" data-product-version="6">Timelines Overview &amp; The Conductor</a>.</p>
+<div class="alert-banner-warning">
+<p><strong>Project Compatibility:</strong> Projects saved with <strong>MadMapper 6.2</strong> cannot be opened in MadMapper 6.1 or older. Keep a backup copy of your project before opening it in 6.2 if you may need to go back. Projects from MadMapper 6.0, 6.1, and 5 are converted automatically when opened.</p>
+</div>
+<h3>Tasks &amp; the GO Button</h3>
+<figure class="image" contenteditable="false"><img class="retina" src="Task List Menu Bar.png" width="1000" height="26" data-media-id="3ep5VwwYVl">
+<figcaption contenteditable="true">Show Sequencer Task List Menu Bar</figcaption>
+</figure>
+<p>A <strong>Task</strong> is a column of a Grid (or a row when the Grid orientation is flipped): the <strong>Scenes</strong> and <strong>Cues</strong> it contains start together. Tasks have <strong>names</strong>, <strong>durations</strong>, and <strong>next-task rules</strong> (<strong>Follow</strong>, <strong>Jump</strong>, or <strong>Random</strong>). Clicking the <strong>GO</strong> button advances to the next Task, allowing an operator to run a show that does not follow a fixed linear timeline (cue to cue)&mdash;such as theatre, live events, or installations reacting to an audience.</p>
+<p><img class="retina" src="Task Column.png" width="271" height="471" data-media-id="LQRlB4st6i"></p>
+<p>When <strong>Task Mode</strong> is active, you can click the <strong>Task Play</strong> button to the left of a task&rsquo;s name to launch that Task immediately, or use the <strong>GO</strong> button in the upper-right area of the Show Sequencer to advance to the next Task. Enabling <strong>Live</strong> in the Show Sequencer toolbar hides the edit controls for show-ready playback.</p>
+<figure class="image" contenteditable="false"><img class="retina" src="Standard Orientation.png" width="800" height="289" data-media-id="l9NR6472sj">
+<figcaption contenteditable="true">Standard Orientation</figcaption>
+</figure>
+<p>&nbsp;</p>
+<h4>Grid Play Modes</h4>
+<p><img class="retina" src="Grid Play Mode.png" width="112" height="108" data-media-id="x9bhSQqVNN"></p>
+<p>Use the mode dropdown in the upper-left corner of the Grid to switch between three playback behaviors:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Play Mode</th>
+<th>Behavior</th>
+<th>GO &amp; Task Play Buttons</th>
+<th>Best For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Task Mode</strong> <em>(default)</em></td>
+<td>Groups Scenes and Cues into Tasks that launch together</td>
+<td>Visible</td>
+<td>Cue-to-cue shows, theatre, and structured live events</td>
+</tr>
+<tr>
+<td><strong>Free Play</strong></td>
+<td>Allows multiple cells to play simultaneously</td>
+<td>Hidden</td>
+<td>Busking live shows (for example, playing along with a band)</td>
+</tr>
+<tr>
+<td><strong>Single Cell</strong></td>
+<td>Allows only one cell to play at a time</td>
+<td>Hidden</td>
+<td>Simple one-at-a-time cue-to-cue playback</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="alert-banner-notes">
+<p><strong>Scenes vs. Cues:</strong> See <a class="int-link" href="scenes-and-cues" data-page-suid="f89QlK5FO1" data-product-slug="madmapper" data-product-version="6">Scenes &amp; Cues</a> for the hierarchy between Scenes and Cues and guidance on when to use each.</p>
+</div>
+<h4>Grid Settings</h4>
+<p>The <strong>Grid Settings</strong> panel lets you configure the dimensions and default behavior of a Grid bank:</p>
+<ul>
+<li><strong>Tasks:</strong> Sets the number of Task columns (or rows) in the Grid.</li>
+<li><strong>Scene Lines:</strong> Sets the number of Scene lines available.</li>
+<li><strong>Cue Lines:</strong> Sets the number of Cue lines available.</li>
+<li><strong>Show Start Previous:</strong> Toggles whether a button to start the previous Task is displayed.</li>
+<li><strong>Default Task Duration:</strong> Sets the default duration assigned to Tasks (for example, <code>5s</code>).</li>
+<li>Click <strong>Apply</strong> to confirm changes.</li>
+</ul>
+<p><img class="retina" src="Grid Settings.png" width="272" height="317" data-media-id="WXNWh8Zbvk"></p>
+<h4>Editing Tasks</h4>
+<figure class="image" contenteditable="false"><img class="retina" src="Rotated Orientation.png" width="800" height="291" data-media-id="1pWPbffMWP">
+<figcaption contenteditable="true">Rotated Orientation. The Task Play button appears to the left of the task name.</figcaption>
+</figure>
+<p>With a Task column (or row, when flipped) selected, click the <strong>Edit</strong> button in the lower portion of the Show Sequencer panel to configure its timing and follow behavior:</p>
+<ul>
+<li><strong>Duration Mode (Auto / Manual):</strong>
+<ul>
+<li><strong>Manual:</strong> Lets you set a specific time for <strong>Pre-Wait</strong> only.</li>
+<li><strong>Auto:</strong> Lets you specify both a <strong>Pre-Wait</strong> and a <strong>Post-Wait</strong> time.</li>
+<li>A Task&rsquo;s duration is derived from its Scene and Cue timelines (see <a class="int-link" href="creating-and-editing-timelines" data-page-suid="i6LwvsxoZj" data-product-slug="madmapper" data-product-version="6">Creating &amp; Editing Timelines</a> for editing individual Scene and Cue timelines).</li>
+<li>If a Scene or Cue has no Pre-Wait, no Post-Wait, and no duration, it executes immediately when you click Play on the Task.</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><strong>Next Task Rules:</strong>
+<ul>
+<li><strong>Follow:</strong> Advances to the next Task in sequence (for example, when Task 1 plays, Task 2 plays next).</li>
+<li><strong>Jump:</strong> Lets you choose a specific Task to run next instead of the following one.</li>
+<li><strong>Random:</strong> Jumps to a random Task within a configurable <strong>Range</strong> (<strong>First</strong> to <strong>Last</strong>).</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li><strong>Auto-play Next when finished:</strong> Toggle this option to automatically advance to the next Task when the current Task completes.</li>
+<li><strong>Alternatives:</strong> Click the <strong>+</strong> icon under <strong>Alternatives</strong> to add an alternate next Task (which can also be triggered remotely via OSC&rsquo;s <code>alternate_next</code> command).</li>
+</ul>
+<p><img class="retina" src="Task List Auto Settings.png" width="800" height="371" data-media-id="SHM5g9d1hK"></p>
+<h4>Controlling Tasks via Controls &amp; OSC</h4>
+<p>Tasks can be triggered from MadMapper Controls and via OSC under the <code>/show/&lt;Bank&gt;/tasks/</code> namespace:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>OSC Address</th>
+<th>Type / Arguments</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/go</code></td>
+<td><code>nil</code></td>
+<td>GO &mdash; run the next Task</td>
+</tr>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/start_next</code></td>
+<td><code>nil</code></td>
+<td>Start the next Task</td>
+</tr>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/start_previous</code></td>
+<td><code>nil</code></td>
+<td>Start the previous Task</td>
+</tr>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/start_by_number</code></td>
+<td><code>INT</code> (1&ndash;256)</td>
+<td>Start a Task by number</td>
+</tr>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/by_number/&lt;N&gt;/start</code></td>
+<td><code>BOOL</code></td>
+<td>Start Task <code>N</code> <em>(listed when the grid&rsquo;s exclusivity mode is <strong>Task</strong>, called Horizontal in 6.0)</em></td>
+</tr>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/by_name/&lt;Task&gt;/start</code></td>
+<td><code>nil</code></td>
+<td>Start a Task by name</td>
+</tr>
+<tr>
+<td><code>/show/&lt;Bank&gt;/tasks/by_name/&lt;Task&gt;/alternate_next/&lt;Target Task&gt;</code></td>
+<td><code>nil</code></td>
+<td>While that Task runs, switch its next target to <code>Target Task</code> <em>(also available under <code>tasks/by_number/&lt;N&gt;/</code>)</em></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>To stop all Scenes and Cues, MadMapper 6.2.0 also adds <code>/show/stop_all</code> (every bank) and <code>/show/&lt;Bank&gt;/stop_all</code> (a single grid bank). For the complete address reference, see the <a class="int-link" href="osc-commands-and-channels-list" data-page-suid="qmigp9hU0x" data-product-slug="madmapper" data-product-version="6">OSC Commands &amp; Channels List</a>.</p>
+<h3>What&rsquo;s New in the Show Sequencer (MadMapper 6.2+)</h3>
+<h4>Separate Banks for Conductors and Grids</h4>
+<p><strong>Conductors</strong> and <strong>Grids</strong> now live in separate banks. Click the <strong>+</strong> button in the Show Sequencer top bar to add a new <strong>Grid</strong> (Scenes / Cues) bank or a new <strong>Conductor</strong> (Timeline) bank. A Conductor can reference Scenes and Cues from any Grid bank.</p>
+<ul>
+<li>When older projects are converted to 6.2, each Conductor moves to its own bank named after its Grid bank with a <code>_Conductor</code> suffix (for example, <code>/show/Bank-1_Conductor/&hellip;</code>).</li>
+<li>Grid banks no longer contain a conductor folder, and Conductor banks have no grid addresses.</li>
+</ul>
+<p><img class="retina" src="New Grid New Conductor.png" width="592" height="66" data-media-id="97SjbKPhXg"></p>
+<h4>Ghost Copies of Scenes &amp; Cues</h4>
+<p>A <strong>ghost copy</strong> is a linked instance of an existing Scene or Cue placed in another slot of the Grid, rather than an independent duplicate. When you update the original Scene or Cue, the changes carry over to its ghost copies&mdash;making it easy to reuse recurring items (such as a blackout, base lighting look, or transition cue) across multiple Tasks without maintaining separate copies.</p>
+<ol>
+<li>Copy an existing Scene or Cue in the Grid (<code>Cmd + C</code> on macOS / <code>Ctrl + C</code> on Windows).</li>
+<li>Right-click another cell in the Grid and select <strong>Paste as Ghost</strong>, or press <code>Cmd + Shift + V</code> (macOS) / <code>Ctrl + Shift + V</code> (Windows).</li>
+</ol>
+<div class="alert-banner-notes">
+<p><strong>Visual Indicator:</strong> Ghost copies display angled striped lines across the cell to show that they are linked.</p>
+</div>
+<figure class="image" contenteditable="false"><img class="retina" src="Ghost Copies Example.png" width="567" height="128" data-media-id="9UqvTs76zn">
+<figcaption contenteditable="true">In this image, the two instances of LED Off are ghost copies with angled lines over top.</figcaption>
+</figure>
+<div class="alert-banner-notes">
+<p><strong>[To be confirmed]:</strong> Confirm whether editing a ghost copy also updates the original Scene/Cue.</p>
+</div>
+<h4>Grid Orientation</h4>
+<p>Use the orientation button to flip the Grid layout so columns and rows swap places&mdash;changing Tasks from running <strong>Left to Right</strong> to running <strong>Top to Bottom</strong>.</p>
+<figure class="image" contenteditable="false"><img class="retina" src="Standard Orientation.png" width="500" height="181" data-media-id="l9NR6472sj">
+<figcaption contenteditable="true">Standard Orientation</figcaption>
+</figure>
+<figure class="image" contenteditable="false"><img class="retina" src="Rotated Orientation.png" width="500" height="182" data-media-id="1pWPbffMWP">
+<figcaption contenteditable="true">Rotated Orientation</figcaption>
+</figure>
+<h4>Timeline Start Point</h4>
+<p>A start marker defines where playback begins when you start a timeline, independently of its loop region.</p>
+<div class="alert-banner-notes">
+<p><strong>[To be confirmed]:</strong> Exact UI steps to place, move, or remove the Start Point marker on a timeline ruler.</p>
+</div>
+<h4>MadLight Tracks</h4>
+<p><img class="retina" src="MadLight Tracks.png" width="900" height="181" data-media-id="LXR0FFO7cy"></p>
+<p>Selecting <strong>Add MadLight Track</strong> adds a DMX sequence track (listed under <strong>MADLIGHT</strong>) that can play back existing recorded DMX sequences as clips or record incoming DMX (for example, all incoming Art-Net) directly into a new clip.</p>
+<ol>
+<li>Select <strong>Add MadLight Track</strong> to create a new track (for example, <code>MadLight-1</code>).</li>
+<li>In the <strong>MadLight Track</strong> inspector, choose your <strong>Rec. Source</strong> (for example, <strong>DMX Output</strong>).</li>
+<li><strong>To insert an existing sequence:</strong> Double-click at the desired time on the track to insert an existing MadLight sequence.</li>
+<li><strong>To record a new DMX clip:</strong> Arm the track using its record button (<code>&bull;</code>), enable timeline recording, and play the timeline. DMX is recorded into a new MadLight sequence added directly to the track.</li>
+</ol>
+<ul>
+<li>MadLight sequences are saved inside the project&rsquo;s <code>MadLightSequences</code> folder, with one <code>&lt;name&gt;.madlight</code> folder per sequence.</li>
+<li>Use the <strong>M</strong> button to mute the track. <em>(MadMapper 6.2.1+)</em> When a MadLight track is muted, it stops sending DMX; when frozen, it stops updating DMX.</li>
+</ul>
+<h4>OSC Query Tracks</h4>
+<p>Selecting <strong>Add OSC Track &rsaquo; OSC Query&hellip;</strong> connects MadMapper as a client to an OSC Query server, lists the parameters it publishes, and creates OSC tracks for them.</p>
+<p><img class="retina" src="OSCQuery Track.png" width="267" height="220" data-media-id="IcdNhQeLkJ"></p>
+<h4>Audio Tracks: Equalizer, Audio Plugins &amp; Level Meters</h4>
+<p><img class="retina" src="Audio Track Options.png" width="900" height="445" data-media-id="kGyoqwUM0O"></p>
+<p>Show Sequencer audio tracks (under <strong>AUDIO</strong>) include expanded mixing, routing, filtering, and metering controls inside the track inspector:</p>
+<ul>
+<li><strong>Audio Track Controls:</strong> Adjust <strong>Track Gain</strong> and switch the track preview display between <strong>Spectrum</strong> and <strong>Waveform</strong>.</li>
+<li><strong>Use as Background:</strong> Toggle the audio display as a background reference and adjust its <strong>Opacity</strong>.</li>
+<li><strong>Audio Routing:</strong> Enable <strong>Audio Routing</strong> to route channels via the output/input matrix (<code>O\I</code>) and set the routing <strong>Level</strong>.</li>
+<li><strong>Audio Filters (<code>+</code> button):</strong>
+<ul>
+<li><strong>Built-in 4-Band Equalizer:</strong> Toggle <strong>Bypass</strong>, select any of bands <strong>1&ndash;4</strong>, enable or disable each band (<strong>Enabled</strong>), choose a <strong>Filter Type</strong> (<strong>High Pass</strong>, <strong>High Pass 48</strong>, <strong>Peak</strong>, <strong>High Shelve</strong>, or <strong>Low Pass</strong>), and adjust <strong>Frequency</strong>, <strong>Gain</strong>, and <strong>Q</strong>.</li>
+<li><strong>Audio Effect Plugins:</strong> Insert audio plugins directly on Show Sequencer audio tracks (and the master output): <strong>VST3</strong> on macOS and Windows, and <strong>Audio Unit</strong> on macOS.</li>
+</ul>
+</li>
+</ul>
+<p><img class="retina" src="Audio Filter Types.png" width="267" height="325" data-media-id="V1vZnpp4kp"></p>
+<ul>
+<li><strong>Audio Output Levels Meter:</strong> Show Sequencer audio tracks (and the Master tab) display an <strong>Audio Output Levels</strong> meter showing post-filter output with a <strong>CLIP</strong> indicator.</li>
+</ul>
+<p><img class="retina" src="Audio Track Equalizer.png" width="900" height="461" data-media-id="BZphzrwYCz"></p>
+<p>For more detail on audio processing and routing, see <a class="int-link" href="audio-routing-multi-channel-sound-cards-and-audio-fx" data-page-suid="vsJMXMbDlD" data-product-slug="madmapper" data-product-version="6">Audio Routing, Multi-Channel Sound Cards &amp; Audio FX</a>.</p>
+<h4>Link Audio Level to Surface Opacity (Montage Clips)</h4>
+<p>On Montage clips, enable <strong>Link Audio level to surface opacity</strong> so a movie&rsquo;s audio level follows the opacity of the surface it is mapped to&mdash;ensuring visual fades also fade the sound.</p>
+<p><img class="retina" src="Link Audio to Surface Opacity.png" width="310" height="69" data-media-id="TnyGgfzPf6"></p>
+<h4>Timecode Monitor</h4>
+<p>When a Conductor is synchronized to an external timecode (<strong>ExtSync</strong>), click the <strong>Timecode Monitor&hellip;</strong> button to open a window displaying the incoming timecode.</p>
+<p><img class="retina" src="Timecode Monitor Window.png" width="422" height="406" data-media-id="79YoFegQFH"></p>
+<h4>Extracted Editor Window</h4>
+<p>The header of the editors panel includes an extract button (next to <strong>Show Sequencer</strong> in the editor dropdown) that opens the selected editor in its own window.</p>
+<h3>Updated Show Sequencer Modules (6.2 &ndash; 6.2.2)</h3>
+<p>Several Modules were renamed in MadMapper 6.2 to match the Show Sequencer terminology. See <a class="int-link" href="8.-modules" data-page-suid="Zu9lM5wmy5" data-product-slug="madmapper" data-product-version="6">8. Modules</a> for general module setup.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Before 6.2</th>
+<th>In 6.2+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Timeline Scheduler</strong></td>
+<td><strong>Show Scheduler</strong></td>
+</tr>
+<tr>
+<td><strong>Timeline Automation</strong></td>
+<td><strong>Show Automation</strong></td>
+</tr>
+<tr>
+<td><strong>Startup Timeline</strong></td>
+<td><strong>Show Startup</strong> <em>(6.2.2+: can target a <strong>Task</strong> / column or a <strong>Cell</strong> via <code>Target/Type</code>)</em></td>
+</tr>
+<tr>
+<td><strong>Idle Timeline</strong></td>
+<td><strong>Show Idle</strong> <em>(6.2.2+: can target a <strong>Task</strong> / column or a <strong>Cell</strong> via <code>Target/Type</code>)</em></td>
+</tr>
+<tr>
+<td><strong>Calendar Scheduler</strong> parameter <strong>Stop on Loop End</strong></td>
+<td><strong>Pause on Loop End</strong></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>Converting MadMapper 6.0 / 6.1 Projects</h3>
+<p>MadMapper 6.2 converts older MadMapper 6 projects automatically when opened:</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Before 6.2</th>
+<th>In 6.2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Timelines editor</td>
+<td><strong>Show Sequencer</strong></td>
+</tr>
+<tr>
+<td>OSC and control addresses starting with <code>/timelines/</code></td>
+<td>Addresses starting with <code>/show/</code></td>
+</tr>
+<tr>
+<td>Grid columns and rows</td>
+<td><strong>Tasks</strong> and <strong>Lines</strong> (e.g., <code>/by_cell/col_1/scene_row_2</code> &rarr; <code>/by_cell/task_1/scenes_2</code>; <code>col_current</code> &rarr; <code>task_current</code>)</td>
+</tr>
+<tr>
+<td>Conductor stored in the same bank as the Grid</td>
+<td>Conductor stored in its own bank with a <code>_Conductor</code> suffix (e.g., <code>/show/Bank-1_Conductor/&hellip;</code>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Controls (MIDI, OSC, DMX, keyboard) and automation tracks inside the project that pointed to renamed items are remapped automatically. If you control MadMapper from external software (such as show controllers, TouchOSC layouts, or scripts), update the OSC addresses on that side.</p>
+<p>For the full list of MadMapper 6.2 changes, see <a class="int-link" href="madmapper-6.2" data-page-suid="IMBSb4Ip2t" data-product-slug="madmapper" data-product-version="6">MadMapper 6.2</a>.</p>

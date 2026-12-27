@@ -41,5 +41,1239 @@
         "pageSlug": "audio-routing-multi-channel-sound-cards-and-audio-fx"
       }
     ]
+  },
+  {
+    "mediaId": "BNGHF4VObF",
+    "filename": "MediaPipe Module.png",
+    "imgName": "MediaPipe Module",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/MediaPipe Module.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:45:54.239Z",
+    "pages": [
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageSlug": "mediapipe-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "ck5ri4ncFc",
+    "filename": "Media Pipe Hands Setup.png",
+    "imgName": "Media Pipe Hands Setup",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Media Pipe Hands Setup.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:48:58.642Z",
+    "pages": [
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageSlug": "mediapipe-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "l64H35gnUR",
+    "filename": "MediaPipe Face Setup.png",
+    "imgName": "MediaPipe Face Setup",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/MediaPipe Face Setup.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:49:13.074Z",
+    "pages": [
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageSlug": "mediapipe-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "vA1Ra5wj1y",
+    "filename": "MediaPipe Controls.png",
+    "imgName": "MediaPipe Controls",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/MediaPipe Controls.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:53:22.261Z",
+    "pages": [
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageSlug": "mediapipe-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "LtAmH3emBN",
+    "filename": "MediaPipe Controls List.png",
+    "imgName": "MediaPipe Controls List",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/MediaPipe Controls List.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:53:53.137Z",
+    "pages": [
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageSlug": "mediapipe-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "nyeKIj844A",
+    "filename": "Media Pipe Features.png",
+    "imgName": "Media Pipe Features",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Media Pipe Features.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:55:29.728Z",
+    "pages": [
+      {
+        "pageSuid": "KCyt05tlvW",
+        "pageSlug": "mediapipe-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "tnOmglhuvL",
+    "filename": "TouchDesigner Module.png",
+    "imgName": "TouchDesigner Module",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/TouchDesigner Module.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:58:44.832Z",
+    "pages": [
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageSlug": "touchdesigner-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "LsKClTLzRw",
+    "filename": "TouchDesigner Module 2.png",
+    "imgName": "TouchDesigner Module 2",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/TouchDesigner Module 2.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T20:59:40.540Z",
+    "pages": [
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageSlug": "touchdesigner-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "bxA41NWeEO",
+    "filename": "TouchEngine Memory.png",
+    "imgName": "TouchEngine Memory",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/TouchEngine Memory.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T21:08:12.987Z",
+    "pages": [
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageSlug": "touchdesigner-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "WCGOGFIPUm",
+    "filename": "TouchDesigner Active in Media Tab.png",
+    "imgName": "TouchDesigner Active in Media Tab",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/TouchDesigner Active in Media Tab.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T21:11:22.749Z",
+    "pages": [
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageSlug": "touchdesigner-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "SkzgurCCPU",
+    "filename": "TouchDesign Module Loaded.png",
+    "imgName": "TouchDesign Module Loaded",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/TouchDesign Module Loaded.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T21:34:38.889Z",
+    "pages": [
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageSlug": "touchdesigner-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "z8CmNk1Lmj",
+    "filename": "TouchDesigner ProjectileObjects Module .tox.png",
+    "imgName": "TouchDesigner ProjectileObjects Module .tox",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/TouchDesigner ProjectileObjects Module .tox.png",
+    "captions": {
+      "en": "TouchDesigner module instance showing the TOX section (Filepath, Reload, Status) and dynamically populated Properties for ProjectileObjects.tox."
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T21:35:22.817Z",
+    "pages": [
+      {
+        "pageSuid": "VZ5uu1IIsA",
+        "pageSlug": "touchdesigner-integration"
+      }
+    ]
+  },
+  {
+    "mediaId": "qSt0PbCiB5",
+    "filename": "Show Sequencer Example.png",
+    "imgName": "Show Sequencer Example",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Show Sequencer Example.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T22:17:02.197Z",
+    "pages": [
+      {
+        "pageSuid": "IMBSb4Ip2t",
+        "pageSlug": "madmapper-6.2"
+      }
+    ]
+  },
+  {
+    "mediaId": "YNW3lIdTsZ",
+    "filename": "Audio FX 2.webp",
+    "imgName": "Audio FX 2",
+    "ext": "webp",
+    "mimetype": "",
+    "url": "/Audio FX 2.webp",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": false,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T22:17:46.863Z",
+    "pages": [
+      {
+        "pageSuid": "IMBSb4Ip2t",
+        "pageSlug": "madmapper-6.2"
+      }
+    ]
+  },
+  {
+    "mediaId": "kwjtSUPJgB",
+    "filename": "CIExy Additional.webp",
+    "imgName": "CIExy Additional",
+    "ext": "webp",
+    "mimetype": "",
+    "url": "/CIExy Additional.webp",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": false,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T22:18:23.560Z",
+    "pages": [
+      {
+        "pageSuid": "IMBSb4Ip2t",
+        "pageSlug": "madmapper-6.2"
+      }
+    ]
+  },
+  {
+    "mediaId": "WHK0SyiLtM",
+    "filename": "The Go Button.png",
+    "imgName": "The Go Button",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/The Go Button.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T22:20:23.854Z",
+    "pages": [
+      {
+        "pageSuid": "IMBSb4Ip2t",
+        "pageSlug": "madmapper-6.2"
+      }
+    ]
+  },
+  {
+    "mediaId": "9UqvTs76zn",
+    "filename": "Ghost Copies Example.png",
+    "imgName": "Ghost Copies Example",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Ghost Copies Example.png",
+    "captions": {
+      "en": "In this image, the two instances of LED Off are ghost copies with angled lines over top."
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-26T22:24:16.738Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "MkVQh9WR4a",
+    "filename": "Show Sequencer.png",
+    "imgName": "Show Sequencer",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Show Sequencer.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T16:05:26.293Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "LQRlB4st6i",
+    "filename": "Task Column.png",
+    "imgName": "Task Column",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Task Column.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T16:06:28.061Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "x9bhSQqVNN",
+    "filename": "Grid Play Mode.png",
+    "imgName": "Grid Play Mode",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Grid Play Mode.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:02:40.546Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "WXNWh8Zbvk",
+    "filename": "Grid Settings.png",
+    "imgName": "Grid Settings",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Grid Settings.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:03:22.539Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "SHM5g9d1hK",
+    "filename": "Task List Auto Settings.png",
+    "imgName": "Task List Auto Settings",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Task List Auto Settings.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:04:24.987Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "l9NR6472sj",
+    "filename": "Standard Orientation.png",
+    "imgName": "Standard Orientation",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Standard Orientation.png",
+    "captions": {
+      "en": "Standard Orientation"
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:05:27.686Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "3ep5VwwYVl",
+    "filename": "Task List Menu Bar.png",
+    "imgName": "Task List Menu Bar",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Task List Menu Bar.png",
+    "captions": {
+      "en": "Show Sequencer Task List Menu Bar"
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:06:12.887Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "1pWPbffMWP",
+    "filename": "Rotated Orientation.png",
+    "imgName": "Rotated Orientation",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Rotated Orientation.png",
+    "captions": {
+      "en": "Rotated Orientation"
+    },
+    "size": [
+      {
+        "name": "full",
+        "dimension": 1920
+      },
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:09:15.484Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "97SjbKPhXg",
+    "filename": "New Grid New Conductor.png",
+    "imgName": "New Grid New Conductor",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/New Grid New Conductor.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:11:42.430Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "LXR0FFO7cy",
+    "filename": "MadLight Tracks.png",
+    "imgName": "MadLight Tracks",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/MadLight Tracks.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:13:20.802Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "IcdNhQeLkJ",
+    "filename": "OSCQuery Track.png",
+    "imgName": "OSCQuery Track",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/OSCQuery Track.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:14:15.807Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "kGyoqwUM0O",
+    "filename": "Audio Track Options.png",
+    "imgName": "Audio Track Options",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Audio Track Options.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:14:50.394Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "BZphzrwYCz",
+    "filename": "Audio Track Equalizer.png",
+    "imgName": "Audio Track Equalizer",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Audio Track Equalizer.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "large",
+        "dimension": 1440
+      },
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:15:38.757Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "V1vZnpp4kp",
+    "filename": "Audio Filter Types.png",
+    "imgName": "Audio Filter Types",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Audio Filter Types.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:16:20.607Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "TnyGgfzPf6",
+    "filename": "Link Audio to Surface Opacity.png",
+    "imgName": "Link Audio to Surface Opacity",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Link Audio to Surface Opacity.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:18:27.941Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
+  },
+  {
+    "mediaId": "79YoFegQFH",
+    "filename": "Timecode Monitor Window.png",
+    "imgName": "Timecode Monitor Window",
+    "ext": "png",
+    "mimetype": "",
+    "url": "/Timecode Monitor Window.png",
+    "captions": {
+      "en": ""
+    },
+    "size": [
+      {
+        "name": "big",
+        "dimension": 600
+      },
+      {
+        "name": "small",
+        "dimension": 350
+      },
+      {
+        "name": "thumbnail",
+        "dimension": 256
+      }
+    ],
+    "retina": true,
+    "edited": 0,
+    "sourceId": null,
+    "date": "2026-12-27T17:39:08.889Z",
+    "pages": [
+      {
+        "pageSuid": "aDxe8yQhnW",
+        "pageSlug": "show-sequencer-and-task-list"
+      }
+    ]
   }
 ]
